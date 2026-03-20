@@ -1,0 +1,10 @@
+7974,250,255,119,255,Eastern Cool Temperate Row Crop
+7964,250,255,119,255,Western Cool Temperate Row Crop
+7977,227,212,28,255,Eastern Cool Temperate Pasture and Hayland
+7310,85,187,194,255,North-Central Interior Dry-Mesic Oak Forest and Woodland
+9817,255,105,46,255,Northern & Central Ruderal Meadow
+7299,1,1,1,255,Developed-Roads
+9315,255,105,46,255,Northern & Central Native Ruderal Forest
+7296,255,122,143,255,Developed-Low Intensity
+7297,253,44,79,255,Developed-Medium Intensity
+7311,85,187,194,255,North-Central Interior Dry Oak Forest and Woodland

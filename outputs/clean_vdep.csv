@@ -1,0 +1,1101 @@
+"model_label","model_code","ref_label","ref_percent","bps_name","current_percent"
+"10130_31_38_39_40_A","10130_31_38_39_40","A",18,"Western Great Plains Dry Bur Oak Forest and Woodland",0
+"10130_31_38_39_40_B","10130_31_38_39_40","B",17,"Western Great Plains Dry Bur Oak Forest and Woodland",20
+"10130_31_38_39_40_C","10130_31_38_39_40","C",35,"Western Great Plains Dry Bur Oak Forest and Woodland",10
+"10130_31_38_39_40_D","10130_31_38_39_40","D",30,"Western Great Plains Dry Bur Oak Forest and Woodland",0
+"10130_31_38_39_40_E","10130_31_38_39_40","E",NA,"Western Great Plains Dry Bur Oak Forest and Woodland",0
+"10130_31_38_39_40_Agriculture","10130_31_38_39_40","Agriculture",0,"Western Great Plains Dry Bur Oak Forest and Woodland",10
+"10130_31_38_39_40_Developed","10130_31_38_39_40","Developed",0,"Western Great Plains Dry Bur Oak Forest and Woodland",3
+"10130_31_38_39_40_Water","10130_31_38_39_40","Water",0,"Western Great Plains Dry Bur Oak Forest and Woodland",0
+"10130_31_38_39_40_UN","10130_31_38_39_40","UN",0,"Western Great Plains Dry Bur Oak Forest and Woodland",39
+"10130_31_38_39_40_UE","10130_31_38_39_40","UE",0,"Western Great Plains Dry Bur Oak Forest and Woodland",16
+"10940_31_38_A","10940_31_38","A",5,"Western Great Plains Sandhill Steppe",0
+"10940_31_38_B","10940_31_38","B",38,"Western Great Plains Sandhill Steppe",12
+"10940_31_38_C","10940_31_38","C",57,"Western Great Plains Sandhill Steppe",0
+"10940_31_38_D","10940_31_38","D",NA,"Western Great Plains Sandhill Steppe",0
+"10940_31_38_E","10940_31_38","E",NA,"Western Great Plains Sandhill Steppe",0
+"10940_31_38_Agriculture","10940_31_38","Agriculture",0,"Western Great Plains Sandhill Steppe",54
+"10940_31_38_Developed","10940_31_38","Developed",0,"Western Great Plains Sandhill Steppe",5
+"10940_31_38_Water","10940_31_38","Water",0,"Western Great Plains Sandhill Steppe",0
+"10940_31_38_UN","10940_31_38","UN",0,"Western Great Plains Sandhill Steppe",13
+"10940_31_38_UE","10940_31_38","UE",0,"Western Great Plains Sandhill Steppe",13
+"11320_31_38_A","11320_31_38","A",30,"Central Mixedgrass Prairie",0
+"11320_31_38_B","11320_31_38","B",67,"Central Mixedgrass Prairie",10
+"11320_31_38_C","11320_31_38","C",3,"Central Mixedgrass Prairie",0
+"11320_31_38_D","11320_31_38","D",NA,"Central Mixedgrass Prairie",0
+"11320_31_38_E","11320_31_38","E",NA,"Central Mixedgrass Prairie",0
+"11320_31_38_Agriculture","11320_31_38","Agriculture",0,"Central Mixedgrass Prairie",76
+"11320_31_38_Developed","11320_31_38","Developed",0,"Central Mixedgrass Prairie",4
+"11320_31_38_Water","11320_31_38","Water",0,"Central Mixedgrass Prairie",0
+"11320_31_38_UN","11320_31_38","UN",0,"Central Mixedgrass Prairie",2
+"11320_31_38_UE","11320_31_38","UE",0,"Central Mixedgrass Prairie",6
+"11410_31_A","11410_31","A",25,"Northwestern Great Plains Mixedgrass Prairie",2
+"11410_31_B","11410_31","B",69,"Northwestern Great Plains Mixedgrass Prairie",54
+"11410_31_C","11410_31","C",6,"Northwestern Great Plains Mixedgrass Prairie",2
+"11410_31_D","11410_31","D",NA,"Northwestern Great Plains Mixedgrass Prairie",0
+"11410_31_E","11410_31","E",NA,"Northwestern Great Plains Mixedgrass Prairie",0
+"11410_31_Agriculture","11410_31","Agriculture",0,"Northwestern Great Plains Mixedgrass Prairie",7
+"11410_31_Developed","11410_31","Developed",0,"Northwestern Great Plains Mixedgrass Prairie",1
+"11410_31_Water","11410_31","Water",0,"Northwestern Great Plains Mixedgrass Prairie",0
+"11410_31_UN","11410_31","UN",0,"Northwestern Great Plains Mixedgrass Prairie",25
+"11410_31_UE","11410_31","UE",0,"Northwestern Great Plains Mixedgrass Prairie",5
+"11410_39_A","11410_39","A",25,"Northwestern Great Plains Mixedgrass Prairie",1
+"11410_39_B","11410_39","B",69,"Northwestern Great Plains Mixedgrass Prairie",2
+"11410_39_C","11410_39","C",6,"Northwestern Great Plains Mixedgrass Prairie",0
+"11410_39_D","11410_39","D",NA,"Northwestern Great Plains Mixedgrass Prairie",0
+"11410_39_E","11410_39","E",NA,"Northwestern Great Plains Mixedgrass Prairie",0
+"11410_39_Agriculture","11410_39","Agriculture",0,"Northwestern Great Plains Mixedgrass Prairie",80
+"11410_39_Developed","11410_39","Developed",0,"Northwestern Great Plains Mixedgrass Prairie",5
+"11410_39_Water","11410_39","Water",0,"Northwestern Great Plains Mixedgrass Prairie",0
+"11410_39_UN","11410_39","UN",0,"Northwestern Great Plains Mixedgrass Prairie",0
+"11410_39_UE","11410_39","UE",0,"Northwestern Great Plains Mixedgrass Prairie",9
+"11410_40_A","11410_40","A",25,"Northwestern Great Plains Mixedgrass Prairie",0
+"11410_40_B","11410_40","B",69,"Northwestern Great Plains Mixedgrass Prairie",3
+"11410_40_C","11410_40","C",6,"Northwestern Great Plains Mixedgrass Prairie",0
+"11410_40_D","11410_40","D",NA,"Northwestern Great Plains Mixedgrass Prairie",0
+"11410_40_E","11410_40","E",NA,"Northwestern Great Plains Mixedgrass Prairie",0
+"11410_40_Agriculture","11410_40","Agriculture",0,"Northwestern Great Plains Mixedgrass Prairie",85
+"11410_40_Developed","11410_40","Developed",0,"Northwestern Great Plains Mixedgrass Prairie",4
+"11410_40_Water","11410_40","Water",0,"Northwestern Great Plains Mixedgrass Prairie",0
+"11410_40_UN","11410_40","UN",0,"Northwestern Great Plains Mixedgrass Prairie",0
+"11410_40_UE","11410_40","UE",0,"Northwestern Great Plains Mixedgrass Prairie",6
+"11480_31_38_A","11480_31_38","A",2,"Western Great Plains Sand Prairie",0
+"11480_31_38_B","11480_31_38","B",77,"Western Great Plains Sand Prairie",22
+"11480_31_38_C","11480_31_38","C",21,"Western Great Plains Sand Prairie",1
+"11480_31_38_D","11480_31_38","D",NA,"Western Great Plains Sand Prairie",0
+"11480_31_38_E","11480_31_38","E",NA,"Western Great Plains Sand Prairie",0
+"11480_31_38_Agriculture","11480_31_38","Agriculture",0,"Western Great Plains Sand Prairie",55
+"11480_31_38_Developed","11480_31_38","Developed",0,"Western Great Plains Sand Prairie",5
+"11480_31_38_Water","11480_31_38","Water",0,"Western Great Plains Sand Prairie",0
+"11480_31_38_UN","11480_31_38","UN",0,"Western Great Plains Sand Prairie",4
+"11480_31_38_UE","11480_31_38","UE",0,"Western Great Plains Sand Prairie",10
+"11500_31_39_40_A","11500_31_39_40","A",39,"Western Great Plains Tallgrass Prairie",2
+"11500_31_39_40_B","11500_31_39_40","B",53,"Western Great Plains Tallgrass Prairie",24
+"11500_31_39_40_C","11500_31_39_40","C",8,"Western Great Plains Tallgrass Prairie",0
+"11500_31_39_40_D","11500_31_39_40","D",NA,"Western Great Plains Tallgrass Prairie",0
+"11500_31_39_40_E","11500_31_39_40","E",NA,"Western Great Plains Tallgrass Prairie",0
+"11500_31_39_40_Agriculture","11500_31_39_40","Agriculture",0,"Western Great Plains Tallgrass Prairie",54
+"11500_31_39_40_Developed","11500_31_39_40","Developed",0,"Western Great Plains Tallgrass Prairie",4
+"11500_31_39_40_Water","11500_31_39_40","Water",0,"Western Great Plains Tallgrass Prairie",0
+"11500_31_39_40_UN","11500_31_39_40","UN",0,"Western Great Plains Tallgrass Prairie",2
+"11500_31_39_40_UE","11500_31_39_40","UE",0,"Western Great Plains Tallgrass Prairie",11
+"11500_38_A","11500_38","A",54,"Western Great Plains Tallgrass Prairie",18
+"11500_38_B","11500_38","B",40,"Western Great Plains Tallgrass Prairie",64
+"11500_38_C","11500_38","C",6,"Western Great Plains Tallgrass Prairie",0
+"11500_38_D","11500_38","D",NA,"Western Great Plains Tallgrass Prairie",0
+"11500_38_E","11500_38","E",NA,"Western Great Plains Tallgrass Prairie",0
+"11500_38_Agriculture","11500_38","Agriculture",0,"Western Great Plains Tallgrass Prairie",3
+"11500_38_Developed","11500_38","Developed",0,"Western Great Plains Tallgrass Prairie",2
+"11500_38_Water","11500_38","Water",0,"Western Great Plains Tallgrass Prairie",0
+"11500_38_UN","11500_38","UN",0,"Western Great Plains Tallgrass Prairie",7
+"11500_38_UE","11500_38","UE",0,"Western Great Plains Tallgrass Prairie",3
+"11620_31_39_40_A","11620_31_39_40","A",14,"Western Great Plains Floodplain Systems",36
+"11620_31_39_40_B","11620_31_39_40","B",28,"Western Great Plains Floodplain Systems",16
+"11620_31_39_40_C","11620_31_39_40","C",36,"Western Great Plains Floodplain Systems",0
+"11620_31_39_40_D","11620_31_39_40","D",11,"Western Great Plains Floodplain Systems",0
+"11620_31_39_40_E","11620_31_39_40","E",11,"Western Great Plains Floodplain Systems",0
+"11620_31_39_40_Agriculture","11620_31_39_40","Agriculture",0,"Western Great Plains Floodplain Systems",33
+"11620_31_39_40_Developed","11620_31_39_40","Developed",0,"Western Great Plains Floodplain Systems",3
+"11620_31_39_40_Water","11620_31_39_40","Water",0,"Western Great Plains Floodplain Systems",0
+"11620_31_39_40_UN","11620_31_39_40","UN",0,"Western Great Plains Floodplain Systems",0
+"11620_31_39_40_UE","11620_31_39_40","UE",0,"Western Great Plains Floodplain Systems",9
+"11620_38_A","11620_38","A",14,"Western Great Plains Floodplain Systems",0
+"11620_38_B","11620_38","B",28,"Western Great Plains Floodplain Systems",11
+"11620_38_C","11620_38","C",36,"Western Great Plains Floodplain Systems",0
+"11620_38_D","11620_38","D",11,"Western Great Plains Floodplain Systems",0
+"11620_38_E","11620_38","E",11,"Western Great Plains Floodplain Systems",0
+"11620_38_Agriculture","11620_38","Agriculture",0,"Western Great Plains Floodplain Systems",52
+"11620_38_Developed","11620_38","Developed",0,"Western Great Plains Floodplain Systems",5
+"11620_38_Water","11620_38","Water",0,"Western Great Plains Floodplain Systems",0
+"11620_38_UN","11620_38","UN",0,"Western Great Plains Floodplain Systems",21
+"11620_38_UE","11620_38","UE",0,"Western Great Plains Floodplain Systems",9
+"13010_40_A","13010_40","A",32,"Boreal Aspen-Birch Forest",17
+"13010_40_B","13010_40","B",29,"Boreal Aspen-Birch Forest",51
+"13010_40_C","13010_40","C",18,"Boreal Aspen-Birch Forest",24
+"13010_40_D","13010_40","D",21,"Boreal Aspen-Birch Forest",2
+"13010_40_E","13010_40","E",NA,"Boreal Aspen-Birch Forest",0
+"13010_40_Agriculture","13010_40","Agriculture",0,"Boreal Aspen-Birch Forest",2
+"13010_40_Developed","13010_40","Developed",0,"Boreal Aspen-Birch Forest",0
+"13010_40_Water","13010_40","Water",0,"Boreal Aspen-Birch Forest",0
+"13010_40_UN","13010_40","UN",0,"Boreal Aspen-Birch Forest",0
+"13010_40_UE","13010_40","UE",0,"Boreal Aspen-Birch Forest",1
+"13020_40_A","13020_40","A",2,"Laurentian-Acadian Northern Hardwoods Forest",0
+"13020_40_B","13020_40","B",4,"Laurentian-Acadian Northern Hardwoods Forest",0
+"13020_40_C","13020_40","C",14,"Laurentian-Acadian Northern Hardwoods Forest",0
+"13020_40_D","13020_40","D",78,"Laurentian-Acadian Northern Hardwoods Forest",0
+"13020_40_E","13020_40","E",2,"Laurentian-Acadian Northern Hardwoods Forest",7
+"13020_40_Agriculture","13020_40","Agriculture",0,"Laurentian-Acadian Northern Hardwoods Forest",63
+"13020_40_Developed","13020_40","Developed",0,"Laurentian-Acadian Northern Hardwoods Forest",1
+"13020_40_Water","13020_40","Water",0,"Laurentian-Acadian Northern Hardwoods Forest",0
+"13020_40_UN","13020_40","UN",0,"Laurentian-Acadian Northern Hardwoods Forest",24
+"13020_40_UE","13020_40","UE",0,"Laurentian-Acadian Northern Hardwoods Forest",3
+"13022_41_50_51_A","13022_41_50_51","A",2,"Laurentian-Acadian Northern Hardwoods Forest - Hemlock",0
+"13022_41_50_51_B","13022_41_50_51","B",4,"Laurentian-Acadian Northern Hardwoods Forest - Hemlock",0
+"13022_41_50_51_C","13022_41_50_51","C",14,"Laurentian-Acadian Northern Hardwoods Forest - Hemlock",0
+"13022_41_50_51_D","13022_41_50_51","D",76,"Laurentian-Acadian Northern Hardwoods Forest - Hemlock",0
+"13022_41_50_51_E","13022_41_50_51","E",4,"Laurentian-Acadian Northern Hardwoods Forest - Hemlock",9
+"13022_41_50_51_Agriculture","13022_41_50_51","Agriculture",0,"Laurentian-Acadian Northern Hardwoods Forest - Hemlock",50
+"13022_41_50_51_Developed","13022_41_50_51","Developed",0,"Laurentian-Acadian Northern Hardwoods Forest - Hemlock",13
+"13022_41_50_51_Water","13022_41_50_51","Water",0,"Laurentian-Acadian Northern Hardwoods Forest - Hemlock",0
+"13022_41_50_51_UN","13022_41_50_51","UN",0,"Laurentian-Acadian Northern Hardwoods Forest - Hemlock",8
+"13022_41_50_51_UE","13022_41_50_51","UE",0,"Laurentian-Acadian Northern Hardwoods Forest - Hemlock",15
+"13030_62_A","13030_62","A",4,"Northeastern Interior Dry-Mesic Oak Forest",0
+"13030_62_B","13030_62","B",15,"Northeastern Interior Dry-Mesic Oak Forest",0
+"13030_62_C","13030_62","C",57,"Northeastern Interior Dry-Mesic Oak Forest",1
+"13030_62_D","13030_62","D",21,"Northeastern Interior Dry-Mesic Oak Forest",8
+"13030_62_E","13030_62","E",3,"Northeastern Interior Dry-Mesic Oak Forest",0
+"13030_62_Agriculture","13030_62","Agriculture",0,"Northeastern Interior Dry-Mesic Oak Forest",34
+"13030_62_Developed","13030_62","Developed",0,"Northeastern Interior Dry-Mesic Oak Forest",39
+"13030_62_Water","13030_62","Water",0,"Northeastern Interior Dry-Mesic Oak Forest",0
+"13030_62_UN","13030_62","UN",0,"Northeastern Interior Dry-Mesic Oak Forest",0
+"13030_62_UE","13030_62","UE",0,"Northeastern Interior Dry-Mesic Oak Forest",16
+"13040_32_43_44_49_A","13040_32_43_44_49","A",7,"Ozark-Ouachita Dry-Mesic Oak Forest",22
+"13040_32_43_44_49_B","13040_32_43_44_49","B",21,"Ozark-Ouachita Dry-Mesic Oak Forest",0
+"13040_32_43_44_49_C","13040_32_43_44_49","C",22,"Ozark-Ouachita Dry-Mesic Oak Forest",0
+"13040_32_43_44_49_D","13040_32_43_44_49","D",33,"Ozark-Ouachita Dry-Mesic Oak Forest",6
+"13040_32_43_44_49_E","13040_32_43_44_49","E",17,"Ozark-Ouachita Dry-Mesic Oak Forest",10
+"13040_32_43_44_49_Agriculture","13040_32_43_44_49","Agriculture",0,"Ozark-Ouachita Dry-Mesic Oak Forest",28
+"13040_32_43_44_49_Developed","13040_32_43_44_49","Developed",0,"Ozark-Ouachita Dry-Mesic Oak Forest",20
+"13040_32_43_44_49_Water","13040_32_43_44_49","Water",0,"Ozark-Ouachita Dry-Mesic Oak Forest",0
+"13040_32_43_44_49_UN","13040_32_43_44_49","UN",0,"Ozark-Ouachita Dry-Mesic Oak Forest",0
+"13040_32_43_44_49_UE","13040_32_43_44_49","UE",0,"Ozark-Ouachita Dry-Mesic Oak Forest",11
+"13050_47_48_A","13050_47_48","A",39,"Southern Interior Low Plateau Dry-Mesic Oak Forest",0
+"13050_47_48_B","13050_47_48","B",2,"Southern Interior Low Plateau Dry-Mesic Oak Forest",0
+"13050_47_48_C","13050_47_48","C",36,"Southern Interior Low Plateau Dry-Mesic Oak Forest",36
+"13050_47_48_D","13050_47_48","D",20,"Southern Interior Low Plateau Dry-Mesic Oak Forest",0
+"13050_47_48_E","13050_47_48","E",3,"Southern Interior Low Plateau Dry-Mesic Oak Forest",0
+"13050_47_48_Agriculture","13050_47_48","Agriculture",0,"Southern Interior Low Plateau Dry-Mesic Oak Forest",32
+"13050_47_48_Developed","13050_47_48","Developed",0,"Southern Interior Low Plateau Dry-Mesic Oak Forest",21
+"13050_47_48_Water","13050_47_48","Water",0,"Southern Interior Low Plateau Dry-Mesic Oak Forest",0
+"13050_47_48_UN","13050_47_48","UN",0,"Southern Interior Low Plateau Dry-Mesic Oak Forest",0
+"13050_47_48_UE","13050_47_48","UE",0,"Southern Interior Low Plateau Dry-Mesic Oak Forest",9
+"13080_38_43_44_A","13080_38_43_44","A",15,"Crosstimbers Oak Forest and Woodland",0
+"13080_38_43_44_B","13080_38_43_44","B",21,"Crosstimbers Oak Forest and Woodland",0
+"13080_38_43_44_C","13080_38_43_44","C",29,"Crosstimbers Oak Forest and Woodland",0
+"13080_38_43_44_D","13080_38_43_44","D",25,"Crosstimbers Oak Forest and Woodland",0
+"13080_38_43_44_E","13080_38_43_44","E",10,"Crosstimbers Oak Forest and Woodland",0
+"13080_38_43_44_Agriculture","13080_38_43_44","Agriculture",0,"Crosstimbers Oak Forest and Woodland",50
+"13080_38_43_44_Developed","13080_38_43_44","Developed",0,"Crosstimbers Oak Forest and Woodland",0
+"13080_38_43_44_Water","13080_38_43_44","Water",0,"Crosstimbers Oak Forest and Woodland",0
+"13080_38_43_44_UN","13080_38_43_44","UN",0,"Crosstimbers Oak Forest and Woodland",0
+"13080_38_43_44_UE","13080_38_43_44","UE",0,"Crosstimbers Oak Forest and Woodland",50
+"13100_38_42_43_A","13100_38_42_43","A",3,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_38_42_43_B","13100_38_42_43","B",12,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_38_42_43_C","13100_38_42_43","C",20,"North-Central Interior Dry-Mesic Oak Forest and Woodland",1
+"13100_38_42_43_D","13100_38_42_43","D",56,"North-Central Interior Dry-Mesic Oak Forest and Woodland",9
+"13100_38_42_43_E","13100_38_42_43","E",9,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_38_42_43_Agriculture","13100_38_42_43","Agriculture",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",71
+"13100_38_42_43_Developed","13100_38_42_43","Developed",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",6
+"13100_38_42_43_Water","13100_38_42_43","Water",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_38_42_43_UN","13100_38_42_43","UN",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_38_42_43_UE","13100_38_42_43","UE",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",8
+"13100_39_A","13100_39","A",3,"North-Central Interior Dry-Mesic Oak Forest and Woodland",11
+"13100_39_B","13100_39","B",14,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_39_C","13100_39","C",35,"North-Central Interior Dry-Mesic Oak Forest and Woodland",11
+"13100_39_D","13100_39","D",42,"North-Central Interior Dry-Mesic Oak Forest and Woodland",25
+"13100_39_E","13100_39","E",6,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_39_Agriculture","13100_39","Agriculture",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",32
+"13100_39_Developed","13100_39","Developed",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",5
+"13100_39_Water","13100_39","Water",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_39_UN","13100_39","UN",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_39_UE","13100_39","UE",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",13
+"13100_41_62_A","13100_41_62","A",5,"North-Central Interior Dry-Mesic Oak Forest and Woodland",2
+"13100_41_62_B","13100_41_62","B",18,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_41_62_C","13100_41_62","C",27,"North-Central Interior Dry-Mesic Oak Forest and Woodland",7
+"13100_41_62_D","13100_41_62","D",45,"North-Central Interior Dry-Mesic Oak Forest and Woodland",14
+"13100_41_62_E","13100_41_62","E",5,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_41_62_Agriculture","13100_41_62","Agriculture",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",42
+"13100_41_62_Developed","13100_41_62","Developed",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",20
+"13100_41_62_Water","13100_41_62","Water",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_41_62_UN","13100_41_62","UN",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_41_62_UE","13100_41_62","UE",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",12
+"13100_44_50_A","13100_44_50","A",3,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_44_50_B","13100_44_50","B",12,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_44_50_C","13100_44_50","C",20,"North-Central Interior Dry-Mesic Oak Forest and Woodland",4
+"13100_44_50_D","13100_44_50","D",57,"North-Central Interior Dry-Mesic Oak Forest and Woodland",26
+"13100_44_50_E","13100_44_50","E",8,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_44_50_Agriculture","13100_44_50","Agriculture",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",38
+"13100_44_50_Developed","13100_44_50","Developed",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",16
+"13100_44_50_Water","13100_44_50","Water",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_44_50_UN","13100_44_50","UN",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_44_50_UE","13100_44_50","UE",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",12
+"13100_47_A","13100_47","A",2,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_47_B","13100_47","B",7,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_47_C","13100_47","C",27,"North-Central Interior Dry-Mesic Oak Forest and Woodland",3
+"13100_47_D","13100_47","D",61,"North-Central Interior Dry-Mesic Oak Forest and Woodland",41
+"13100_47_E","13100_47","E",3,"North-Central Interior Dry-Mesic Oak Forest and Woodland",1
+"13100_47_Agriculture","13100_47","Agriculture",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",32
+"13100_47_Developed","13100_47","Developed",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",11
+"13100_47_Water","13100_47","Water",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_47_UN","13100_47","UN",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_47_UE","13100_47","UE",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",9
+"13100_49_A","13100_49","A",5,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_49_B","13100_49","B",12,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_49_C","13100_49","C",13,"North-Central Interior Dry-Mesic Oak Forest and Woodland",2
+"13100_49_D","13100_49","D",65,"North-Central Interior Dry-Mesic Oak Forest and Woodland",14
+"13100_49_E","13100_49","E",5,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_49_Agriculture","13100_49","Agriculture",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",54
+"13100_49_Developed","13100_49","Developed",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",16
+"13100_49_Water","13100_49","Water",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_49_UN","13100_49","UN",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_49_UE","13100_49","UE",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",10
+"13100_51_A","13100_51","A",3,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_51_B","13100_51","B",7,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_51_C","13100_51","C",27,"North-Central Interior Dry-Mesic Oak Forest and Woodland",6
+"13100_51_D","13100_51","D",61,"North-Central Interior Dry-Mesic Oak Forest and Woodland",12
+"13100_51_E","13100_51","E",2,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_51_Agriculture","13100_51","Agriculture",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",44
+"13100_51_Developed","13100_51","Developed",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",18
+"13100_51_Water","13100_51","Water",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_51_UN","13100_51","UN",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_51_UE","13100_51","UE",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",16
+"13100_52_A","13100_52","A",6,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_52_B","13100_52","B",12,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_52_C","13100_52","C",13,"North-Central Interior Dry-Mesic Oak Forest and Woodland",1
+"13100_52_D","13100_52","D",64,"North-Central Interior Dry-Mesic Oak Forest and Woodland",8
+"13100_52_E","13100_52","E",5,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_52_Agriculture","13100_52","Agriculture",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",61
+"13100_52_Developed","13100_52","Developed",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",16
+"13100_52_Water","13100_52","Water",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_52_UN","13100_52","UN",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",0
+"13100_52_UE","13100_52","UE",0,"North-Central Interior Dry-Mesic Oak Forest and Woodland",11
+"13110_39_A","13110_39","A",5,"North-Central Interior Dry Oak Forest and Woodland",24
+"13110_39_B","13110_39","B",32,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_39_C","13110_39","C",47,"North-Central Interior Dry Oak Forest and Woodland",20
+"13110_39_D","13110_39","D",10,"North-Central Interior Dry Oak Forest and Woodland",17
+"13110_39_E","13110_39","E",6,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_39_Agriculture","13110_39","Agriculture",0,"North-Central Interior Dry Oak Forest and Woodland",11
+"13110_39_Developed","13110_39","Developed",0,"North-Central Interior Dry Oak Forest and Woodland",3
+"13110_39_Water","13110_39","Water",0,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_39_UN","13110_39","UN",0,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_39_UE","13110_39","UE",0,"North-Central Interior Dry Oak Forest and Woodland",17
+"13110_42_43_A","13110_42_43","A",3,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_42_43_B","13110_42_43","B",8,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_42_43_C","13110_42_43","C",51,"North-Central Interior Dry Oak Forest and Woodland",6
+"13110_42_43_D","13110_42_43","D",34,"North-Central Interior Dry Oak Forest and Woodland",23
+"13110_42_43_E","13110_42_43","E",4,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_42_43_Agriculture","13110_42_43","Agriculture",0,"North-Central Interior Dry Oak Forest and Woodland",50
+"13110_42_43_Developed","13110_42_43","Developed",0,"North-Central Interior Dry Oak Forest and Woodland",8
+"13110_42_43_Water","13110_42_43","Water",0,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_42_43_UN","13110_42_43","UN",0,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_42_43_UE","13110_42_43","UE",0,"North-Central Interior Dry Oak Forest and Woodland",10
+"13110_44_A","13110_44","A",4,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_44_B","13110_44","B",25,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_44_C","13110_44","C",36,"North-Central Interior Dry Oak Forest and Woodland",3
+"13110_44_D","13110_44","D",30,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_44_E","13110_44","E",5,"North-Central Interior Dry Oak Forest and Woodland",34
+"13110_44_Agriculture","13110_44","Agriculture",0,"North-Central Interior Dry Oak Forest and Woodland",43
+"13110_44_Developed","13110_44","Developed",0,"North-Central Interior Dry Oak Forest and Woodland",6
+"13110_44_Water","13110_44","Water",0,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_44_UN","13110_44","UN",0,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_44_UE","13110_44","UE",0,"North-Central Interior Dry Oak Forest and Woodland",10
+"13110_49_A","13110_49","A",3,"North-Central Interior Dry Oak Forest and Woodland",1
+"13110_49_B","13110_49","B",8,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_49_C","13110_49","C",38,"North-Central Interior Dry Oak Forest and Woodland",3
+"13110_49_D","13110_49","D",47,"North-Central Interior Dry Oak Forest and Woodland",22
+"13110_49_E","13110_49","E",4,"North-Central Interior Dry Oak Forest and Woodland",1
+"13110_49_Agriculture","13110_49","Agriculture",0,"North-Central Interior Dry Oak Forest and Woodland",42
+"13110_49_Developed","13110_49","Developed",0,"North-Central Interior Dry Oak Forest and Woodland",11
+"13110_49_Water","13110_49","Water",0,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_49_UN","13110_49","UN",0,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_49_UE","13110_49","UE",0,"North-Central Interior Dry Oak Forest and Woodland",15
+"13110_50_A","13110_50","A",4,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_50_B","13110_50","B",26,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_50_C","13110_50","C",36,"North-Central Interior Dry Oak Forest and Woodland",10
+"13110_50_D","13110_50","D",29,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_50_E","13110_50","E",5,"North-Central Interior Dry Oak Forest and Woodland",19
+"13110_50_Agriculture","13110_50","Agriculture",0,"North-Central Interior Dry Oak Forest and Woodland",39
+"13110_50_Developed","13110_50","Developed",0,"North-Central Interior Dry Oak Forest and Woodland",11
+"13110_50_Water","13110_50","Water",0,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_50_UN","13110_50","UN",0,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_50_UE","13110_50","UE",0,"North-Central Interior Dry Oak Forest and Woodland",17
+"13110_51_A","13110_51","A",3,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_51_B","13110_51","B",9,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_51_C","13110_51","C",50,"North-Central Interior Dry Oak Forest and Woodland",7
+"13110_51_D","13110_51","D",34,"North-Central Interior Dry Oak Forest and Woodland",17
+"13110_51_E","13110_51","E",4,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_51_Agriculture","13110_51","Agriculture",0,"North-Central Interior Dry Oak Forest and Woodland",37
+"13110_51_Developed","13110_51","Developed",0,"North-Central Interior Dry Oak Forest and Woodland",17
+"13110_51_Water","13110_51","Water",0,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_51_UN","13110_51","UN",0,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_51_UE","13110_51","UE",0,"North-Central Interior Dry Oak Forest and Woodland",18
+"13110_52_A","13110_52","A",3,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_52_B","13110_52","B",8,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_52_C","13110_52","C",38,"North-Central Interior Dry Oak Forest and Woodland",1
+"13110_52_D","13110_52","D",48,"North-Central Interior Dry Oak Forest and Woodland",13
+"13110_52_E","13110_52","E",3,"North-Central Interior Dry Oak Forest and Woodland",1
+"13110_52_Agriculture","13110_52","Agriculture",0,"North-Central Interior Dry Oak Forest and Woodland",52
+"13110_52_Developed","13110_52","Developed",0,"North-Central Interior Dry Oak Forest and Woodland",17
+"13110_52_Water","13110_52","Water",0,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_52_UN","13110_52","UN",0,"North-Central Interior Dry Oak Forest and Woodland",0
+"13110_52_UE","13110_52","UE",0,"North-Central Interior Dry Oak Forest and Woodland",13
+"13130_47_50_51_A","13130_47_50_51","A",8,"North-Central Interior Beech-Maple Forest",0
+"13130_47_50_51_B","13130_47_50_51","B",9,"North-Central Interior Beech-Maple Forest",0
+"13130_47_50_51_C","13130_47_50_51","C",14,"North-Central Interior Beech-Maple Forest",12
+"13130_47_50_51_D","13130_47_50_51","D",69,"North-Central Interior Beech-Maple Forest",0
+"13130_47_50_51_E","13130_47_50_51","E",NA,"North-Central Interior Beech-Maple Forest",0
+"13130_47_50_51_Agriculture","13130_47_50_51","Agriculture",0,"North-Central Interior Beech-Maple Forest",52
+"13130_47_50_51_Developed","13130_47_50_51","Developed",0,"North-Central Interior Beech-Maple Forest",19
+"13130_47_50_51_Water","13130_47_50_51","Water",0,"North-Central Interior Beech-Maple Forest",0
+"13130_47_50_51_UN","13130_47_50_51","UN",0,"North-Central Interior Beech-Maple Forest",0
+"13130_47_50_51_UE","13130_47_50_51","UE",0,"North-Central Interior Beech-Maple Forest",14
+"13130_49_52_62_A","13130_49_52_62","A",8,"North-Central Interior Beech-Maple Forest",0
+"13130_49_52_62_B","13130_49_52_62","B",8,"North-Central Interior Beech-Maple Forest",0
+"13130_49_52_62_C","13130_49_52_62","C",14,"North-Central Interior Beech-Maple Forest",4
+"13130_49_52_62_D","13130_49_52_62","D",70,"North-Central Interior Beech-Maple Forest",0
+"13130_49_52_62_E","13130_49_52_62","E",NA,"North-Central Interior Beech-Maple Forest",0
+"13130_49_52_62_Agriculture","13130_49_52_62","Agriculture",0,"North-Central Interior Beech-Maple Forest",75
+"13130_49_52_62_Developed","13130_49_52_62","Developed",0,"North-Central Interior Beech-Maple Forest",12
+"13130_49_52_62_Water","13130_49_52_62","Water",0,"North-Central Interior Beech-Maple Forest",0
+"13130_49_52_62_UN","13130_49_52_62","UN",0,"North-Central Interior Beech-Maple Forest",0
+"13130_49_52_62_UE","13130_49_52_62","UE",0,"North-Central Interior Beech-Maple Forest",8
+"13140_38_39_40_41_42_43_44_50_A","13140_38_39_40_41_42_43_44_50","A",8,"North-Central Interior Maple-Basswood Forest",0
+"13140_38_39_40_41_42_43_44_50_B","13140_38_39_40_41_42_43_44_50","B",9,"North-Central Interior Maple-Basswood Forest",0
+"13140_38_39_40_41_42_43_44_50_C","13140_38_39_40_41_42_43_44_50","C",14,"North-Central Interior Maple-Basswood Forest",13
+"13140_38_39_40_41_42_43_44_50_D","13140_38_39_40_41_42_43_44_50","D",69,"North-Central Interior Maple-Basswood Forest",0
+"13140_38_39_40_41_42_43_44_50_E","13140_38_39_40_41_42_43_44_50","E",NA,"North-Central Interior Maple-Basswood Forest",0
+"13140_38_39_40_41_42_43_44_50_Agriculture","13140_38_39_40_41_42_43_44_50","Agriculture",0,"North-Central Interior Maple-Basswood Forest",58
+"13140_38_39_40_41_42_43_44_50_Developed","13140_38_39_40_41_42_43_44_50","Developed",0,"North-Central Interior Maple-Basswood Forest",10
+"13140_38_39_40_41_42_43_44_50_Water","13140_38_39_40_41_42_43_44_50","Water",0,"North-Central Interior Maple-Basswood Forest",0
+"13140_38_39_40_41_42_43_44_50_UN","13140_38_39_40_41_42_43_44_50","UN",0,"North-Central Interior Maple-Basswood Forest",4
+"13140_38_39_40_41_42_43_44_50_UE","13140_38_39_40_41_42_43_44_50","UE",0,"North-Central Interior Maple-Basswood Forest",12
+"13140_49_A","13140_49","A",8,"North-Central Interior Maple-Basswood Forest",0
+"13140_49_B","13140_49","B",8,"North-Central Interior Maple-Basswood Forest",0
+"13140_49_C","13140_49","C",14,"North-Central Interior Maple-Basswood Forest",30
+"13140_49_D","13140_49","D",70,"North-Central Interior Maple-Basswood Forest",0
+"13140_49_E","13140_49","E",NA,"North-Central Interior Maple-Basswood Forest",0
+"13140_49_Agriculture","13140_49","Agriculture",0,"North-Central Interior Maple-Basswood Forest",41
+"13140_49_Developed","13140_49","Developed",0,"North-Central Interior Maple-Basswood Forest",10
+"13140_49_Water","13140_49","Water",0,"North-Central Interior Maple-Basswood Forest",0
+"13140_49_UN","13140_49","UN",0,"North-Central Interior Maple-Basswood Forest",5
+"13140_49_UE","13140_49","UE",0,"North-Central Interior Maple-Basswood Forest",11
+"13210_47_48_53_57_A","13210_47_48_53_57","A",2,"South-Central Interior Mesophytic Forest",0
+"13210_47_48_53_57_B","13210_47_48_53_57","B",11,"South-Central Interior Mesophytic Forest",36
+"13210_47_48_53_57_C","13210_47_48_53_57","C",32,"South-Central Interior Mesophytic Forest",0
+"13210_47_48_53_57_D","13210_47_48_53_57","D",55,"South-Central Interior Mesophytic Forest",0
+"13210_47_48_53_57_E","13210_47_48_53_57","E",NA,"South-Central Interior Mesophytic Forest",0
+"13210_47_48_53_57_Agriculture","13210_47_48_53_57","Agriculture",0,"South-Central Interior Mesophytic Forest",18
+"13210_47_48_53_57_Developed","13210_47_48_53_57","Developed",0,"South-Central Interior Mesophytic Forest",35
+"13210_47_48_53_57_Water","13210_47_48_53_57","Water",0,"South-Central Interior Mesophytic Forest",0
+"13210_47_48_53_57_UN","13210_47_48_53_57","UN",0,"South-Central Interior Mesophytic Forest",0
+"13210_47_48_53_57_UE","13210_47_48_53_57","UE",0,"South-Central Interior Mesophytic Forest",9
+"13210_49_A","13210_49","A",3,"South-Central Interior Mesophytic Forest",0
+"13210_49_B","13210_49","B",35,"South-Central Interior Mesophytic Forest",21
+"13210_49_C","13210_49","C",62,"South-Central Interior Mesophytic Forest",0
+"13210_49_D","13210_49","D",NA,"South-Central Interior Mesophytic Forest",0
+"13210_49_E","13210_49","E",NA,"South-Central Interior Mesophytic Forest",0
+"13210_49_Agriculture","13210_49","Agriculture",0,"South-Central Interior Mesophytic Forest",46
+"13210_49_Developed","13210_49","Developed",0,"South-Central Interior Mesophytic Forest",11
+"13210_49_Water","13210_49","Water",0,"South-Central Interior Mesophytic Forest",0
+"13210_49_UN","13210_49","UN",0,"South-Central Interior Mesophytic Forest",5
+"13210_49_UE","13210_49","UE",0,"South-Central Interior Mesophytic Forest",13
+"13260_47_A","13260_47","A",15,"South-Central Interior/Upper Coastal Plain Flatwoods",0
+"13260_47_B","13260_47","B",14,"South-Central Interior/Upper Coastal Plain Flatwoods",0
+"13260_47_C","13260_47","C",20,"South-Central Interior/Upper Coastal Plain Flatwoods",0
+"13260_47_D","13260_47","D",38,"South-Central Interior/Upper Coastal Plain Flatwoods",35
+"13260_47_E","13260_47","E",13,"South-Central Interior/Upper Coastal Plain Flatwoods",30
+"13260_47_Agriculture","13260_47","Agriculture",0,"South-Central Interior/Upper Coastal Plain Flatwoods",21
+"13260_47_Developed","13260_47","Developed",0,"South-Central Interior/Upper Coastal Plain Flatwoods",3
+"13260_47_Water","13260_47","Water",0,"South-Central Interior/Upper Coastal Plain Flatwoods",0
+"13260_47_UN","13260_47","UN",0,"South-Central Interior/Upper Coastal Plain Flatwoods",0
+"13260_47_UE","13260_47","UE",0,"South-Central Interior/Upper Coastal Plain Flatwoods",8
+"13310_39_40_41_A","13310_39_40_41","A",16,"Eastern Great Plains Tallgrass Aspen Parkland",6
+"13310_39_40_41_B","13310_39_40_41","B",57,"Eastern Great Plains Tallgrass Aspen Parkland",1
+"13310_39_40_41_C","13310_39_40_41","C",27,"Eastern Great Plains Tallgrass Aspen Parkland",8
+"13310_39_40_41_D","13310_39_40_41","D",NA,"Eastern Great Plains Tallgrass Aspen Parkland",0
+"13310_39_40_41_E","13310_39_40_41","E",NA,"Eastern Great Plains Tallgrass Aspen Parkland",0
+"13310_39_40_41_Agriculture","13310_39_40_41","Agriculture",0,"Eastern Great Plains Tallgrass Aspen Parkland",42
+"13310_39_40_41_Developed","13310_39_40_41","Developed",0,"Eastern Great Plains Tallgrass Aspen Parkland",2
+"13310_39_40_41_Water","13310_39_40_41","Water",0,"Eastern Great Plains Tallgrass Aspen Parkland",0
+"13310_39_40_41_UN","13310_39_40_41","UN",0,"Eastern Great Plains Tallgrass Aspen Parkland",19
+"13310_39_40_41_UE","13310_39_40_41","UE",0,"Eastern Great Plains Tallgrass Aspen Parkland",18
+"13340_32_43_44_A","13340_32_43_44","A",8,"Ozark-Ouachita Mesic Hardwood Forest",20
+"13340_32_43_44_B","13340_32_43_44","B",24,"Ozark-Ouachita Mesic Hardwood Forest",1
+"13340_32_43_44_C","13340_32_43_44","C",68,"Ozark-Ouachita Mesic Hardwood Forest",45
+"13340_32_43_44_D","13340_32_43_44","D",NA,"Ozark-Ouachita Mesic Hardwood Forest",0
+"13340_32_43_44_E","13340_32_43_44","E",NA,"Ozark-Ouachita Mesic Hardwood Forest",0
+"13340_32_43_44_Agriculture","13340_32_43_44","Agriculture",0,"Ozark-Ouachita Mesic Hardwood Forest",14
+"13340_32_43_44_Developed","13340_32_43_44","Developed",0,"Ozark-Ouachita Mesic Hardwood Forest",11
+"13340_32_43_44_Water","13340_32_43_44","Water",0,"Ozark-Ouachita Mesic Hardwood Forest",0
+"13340_32_43_44_UN","13340_32_43_44","UN",0,"Ozark-Ouachita Mesic Hardwood Forest",0
+"13340_32_43_44_UE","13340_32_43_44","UE",0,"Ozark-Ouachita Mesic Hardwood Forest",6
+"13440_41_A","13440_41","A",2,"Boreal Jack Pine-Black Spruce Forest",2
+"13440_41_B","13440_41","B",22,"Boreal Jack Pine-Black Spruce Forest",0
+"13440_41_C","13440_41","C",3,"Boreal Jack Pine-Black Spruce Forest",9
+"13440_41_D","13440_41","D",51,"Boreal Jack Pine-Black Spruce Forest",0
+"13440_41_E","13440_41","E",22,"Boreal Jack Pine-Black Spruce Forest",6
+"13440_41_Agriculture","13440_41","Agriculture",0,"Boreal Jack Pine-Black Spruce Forest",18
+"13440_41_Developed","13440_41","Developed",0,"Boreal Jack Pine-Black Spruce Forest",14
+"13440_41_Water","13440_41","Water",0,"Boreal Jack Pine-Black Spruce Forest",0
+"13440_41_UN","13440_41","UN",0,"Boreal Jack Pine-Black Spruce Forest",20
+"13440_41_UE","13440_41","UE",0,"Boreal Jack Pine-Black Spruce Forest",28
+"13442_51_A","13442_51","A",31,"Boreal Jack Pine-Black Spruce Forest - Spruce-Fir",0
+"13442_51_B","13442_51","B",34,"Boreal Jack Pine-Black Spruce Forest - Spruce-Fir",3
+"13442_51_C","13442_51","C",25,"Boreal Jack Pine-Black Spruce Forest - Spruce-Fir",9
+"13442_51_D","13442_51","D",10,"Boreal Jack Pine-Black Spruce Forest - Spruce-Fir",0
+"13442_51_E","13442_51","E",NA,"Boreal Jack Pine-Black Spruce Forest - Spruce-Fir",0
+"13442_51_Agriculture","13442_51","Agriculture",0,"Boreal Jack Pine-Black Spruce Forest - Spruce-Fir",12
+"13442_51_Developed","13442_51","Developed",0,"Boreal Jack Pine-Black Spruce Forest - Spruce-Fir",11
+"13442_51_Water","13442_51","Water",0,"Boreal Jack Pine-Black Spruce Forest - Spruce-Fir",0
+"13442_51_UN","13442_51","UN",0,"Boreal Jack Pine-Black Spruce Forest - Spruce-Fir",23
+"13442_51_UE","13442_51","UE",0,"Boreal Jack Pine-Black Spruce Forest - Spruce-Fir",39
+"13530_47_A","13530_47","A",15,"Southern Appalachian Low-Elevation Pine Forest",0
+"13530_47_B","13530_47","B",3,"Southern Appalachian Low-Elevation Pine Forest",0
+"13530_47_C","13530_47","C",36,"Southern Appalachian Low-Elevation Pine Forest",0
+"13530_47_D","13530_47","D",43,"Southern Appalachian Low-Elevation Pine Forest",41
+"13530_47_E","13530_47","E",3,"Southern Appalachian Low-Elevation Pine Forest",11
+"13530_47_Agriculture","13530_47","Agriculture",0,"Southern Appalachian Low-Elevation Pine Forest",23
+"13530_47_Developed","13530_47","Developed",0,"Southern Appalachian Low-Elevation Pine Forest",8
+"13530_47_Water","13530_47","Water",0,"Southern Appalachian Low-Elevation Pine Forest",0
+"13530_47_UN","13530_47","UN",0,"Southern Appalachian Low-Elevation Pine Forest",0
+"13530_47_UE","13530_47","UE",0,"Southern Appalachian Low-Elevation Pine Forest",15
+"13620_41_50_A","13620_41_50","A",14,"Laurentian-Acadian Northern Pine(-Oak) Forest",4
+"13620_41_50_B","13620_41_50","B",10,"Laurentian-Acadian Northern Pine(-Oak) Forest",52
+"13620_41_50_C","13620_41_50","C",7,"Laurentian-Acadian Northern Pine(-Oak) Forest",10
+"13620_41_50_D","13620_41_50","D",8,"Laurentian-Acadian Northern Pine(-Oak) Forest",0
+"13620_41_50_E","13620_41_50","E",61,"Laurentian-Acadian Northern Pine(-Oak) Forest",0
+"13620_41_50_Agriculture","13620_41_50","Agriculture",0,"Laurentian-Acadian Northern Pine(-Oak) Forest",12
+"13620_41_50_Developed","13620_41_50","Developed",0,"Laurentian-Acadian Northern Pine(-Oak) Forest",6
+"13620_41_50_Water","13620_41_50","Water",0,"Laurentian-Acadian Northern Pine(-Oak) Forest",0
+"13620_41_50_UN","13620_41_50","UN",0,"Laurentian-Acadian Northern Pine(-Oak) Forest",0
+"13620_41_50_UE","13620_41_50","UE",0,"Laurentian-Acadian Northern Pine(-Oak) Forest",12
+"13620_51_63_64_65_66_A","13620_51_63_64_65_66","A",13,"Laurentian-Acadian Northern Pine(-Oak) Forest",0
+"13620_51_63_64_65_66_B","13620_51_63_64_65_66","B",13,"Laurentian-Acadian Northern Pine(-Oak) Forest",24
+"13620_51_63_64_65_66_C","13620_51_63_64_65_66","C",48,"Laurentian-Acadian Northern Pine(-Oak) Forest",0
+"13620_51_63_64_65_66_D","13620_51_63_64_65_66","D",26,"Laurentian-Acadian Northern Pine(-Oak) Forest",0
+"13620_51_63_64_65_66_E","13620_51_63_64_65_66","E",NA,"Laurentian-Acadian Northern Pine(-Oak) Forest",0
+"13620_51_63_64_65_66_Agriculture","13620_51_63_64_65_66","Agriculture",0,"Laurentian-Acadian Northern Pine(-Oak) Forest",34
+"13620_51_63_64_65_66_Developed","13620_51_63_64_65_66","Developed",0,"Laurentian-Acadian Northern Pine(-Oak) Forest",16
+"13620_51_63_64_65_66_Water","13620_51_63_64_65_66","Water",0,"Laurentian-Acadian Northern Pine(-Oak) Forest",0
+"13620_51_63_64_65_66_UN","13620_51_63_64_65_66","UN",0,"Laurentian-Acadian Northern Pine(-Oak) Forest",0
+"13620_51_63_64_65_66_UE","13620_51_63_64_65_66","UE",0,"Laurentian-Acadian Northern Pine(-Oak) Forest",22
+"13622_41_50_A","13622_41_50","A",17,"Laurentian-Acadian Northern Pine(-Oak) Forest - Pine Dominated",3
+"13622_41_50_B","13622_41_50","B",18,"Laurentian-Acadian Northern Pine(-Oak) Forest - Pine Dominated",50
+"13622_41_50_C","13622_41_50","C",16,"Laurentian-Acadian Northern Pine(-Oak) Forest - Pine Dominated",0
+"13622_41_50_D","13622_41_50","D",18,"Laurentian-Acadian Northern Pine(-Oak) Forest - Pine Dominated",15
+"13622_41_50_E","13622_41_50","E",31,"Laurentian-Acadian Northern Pine(-Oak) Forest - Pine Dominated",0
+"13622_41_50_Agriculture","13622_41_50","Agriculture",0,"Laurentian-Acadian Northern Pine(-Oak) Forest - Pine Dominated",7
+"13622_41_50_Developed","13622_41_50","Developed",0,"Laurentian-Acadian Northern Pine(-Oak) Forest - Pine Dominated",6
+"13622_41_50_Water","13622_41_50","Water",0,"Laurentian-Acadian Northern Pine(-Oak) Forest - Pine Dominated",0
+"13622_41_50_UN","13622_41_50","UN",0,"Laurentian-Acadian Northern Pine(-Oak) Forest - Pine Dominated",6
+"13622_41_50_UE","13622_41_50","UE",0,"Laurentian-Acadian Northern Pine(-Oak) Forest - Pine Dominated",10
+"13630_47_53_A","13630_47_53","A",17,"Central Interior Highlands Dry Acidic Glade and Barrens",0
+"13630_47_53_B","13630_47_53","B",30,"Central Interior Highlands Dry Acidic Glade and Barrens",0
+"13630_47_53_C","13630_47_53","C",36,"Central Interior Highlands Dry Acidic Glade and Barrens",0
+"13630_47_53_D","13630_47_53","D",14,"Central Interior Highlands Dry Acidic Glade and Barrens",3
+"13630_47_53_E","13630_47_53","E",3,"Central Interior Highlands Dry Acidic Glade and Barrens",23
+"13630_47_53_Agriculture","13630_47_53","Agriculture",0,"Central Interior Highlands Dry Acidic Glade and Barrens",52
+"13630_47_53_Developed","13630_47_53","Developed",0,"Central Interior Highlands Dry Acidic Glade and Barrens",9
+"13630_47_53_Water","13630_47_53","Water",0,"Central Interior Highlands Dry Acidic Glade and Barrens",0
+"13630_47_53_UN","13630_47_53","UN",0,"Central Interior Highlands Dry Acidic Glade and Barrens",0
+"13630_47_53_UE","13630_47_53","UE",0,"Central Interior Highlands Dry Acidic Glade and Barrens",10
+"13651_40_41_50_A","13651_40_41_50","A",12,"Boreal White Spruce-Fir-Hardwood Forest - Inland",13
+"13651_40_41_50_B","13651_40_41_50","B",5,"Boreal White Spruce-Fir-Hardwood Forest - Inland",0
+"13651_40_41_50_C","13651_40_41_50","C",15,"Boreal White Spruce-Fir-Hardwood Forest - Inland",1
+"13651_40_41_50_D","13651_40_41_50","D",68,"Boreal White Spruce-Fir-Hardwood Forest - Inland",43
+"13651_40_41_50_E","13651_40_41_50","E",NA,"Boreal White Spruce-Fir-Hardwood Forest - Inland",0
+"13651_40_41_50_Agriculture","13651_40_41_50","Agriculture",0,"Boreal White Spruce-Fir-Hardwood Forest - Inland",19
+"13651_40_41_50_Developed","13651_40_41_50","Developed",0,"Boreal White Spruce-Fir-Hardwood Forest - Inland",2
+"13651_40_41_50_Water","13651_40_41_50","Water",0,"Boreal White Spruce-Fir-Hardwood Forest - Inland",0
+"13651_40_41_50_UN","13651_40_41_50","UN",0,"Boreal White Spruce-Fir-Hardwood Forest - Inland",0
+"13651_40_41_50_UE","13651_40_41_50","UE",0,"Boreal White Spruce-Fir-Hardwood Forest - Inland",18
+"13651_51_A","13651_51","A",7,"Boreal White Spruce-Fir-Hardwood Forest - Inland",1
+"13651_51_B","13651_51","B",22,"Boreal White Spruce-Fir-Hardwood Forest - Inland",0
+"13651_51_C","13651_51","C",7,"Boreal White Spruce-Fir-Hardwood Forest - Inland",3
+"13651_51_D","13651_51","D",64,"Boreal White Spruce-Fir-Hardwood Forest - Inland",60
+"13651_51_E","13651_51","E",NA,"Boreal White Spruce-Fir-Hardwood Forest - Inland",0
+"13651_51_Agriculture","13651_51","Agriculture",0,"Boreal White Spruce-Fir-Hardwood Forest - Inland",15
+"13651_51_Developed","13651_51","Developed",0,"Boreal White Spruce-Fir-Hardwood Forest - Inland",7
+"13651_51_Water","13651_51","Water",0,"Boreal White Spruce-Fir-Hardwood Forest - Inland",0
+"13651_51_UN","13651_51","UN",0,"Boreal White Spruce-Fir-Hardwood Forest - Inland",0
+"13651_51_UE","13651_51","UE",0,"Boreal White Spruce-Fir-Hardwood Forest - Inland",11
+"13652_41_A","13652_41","A",3,"Boreal White Spruce-Fir-Hardwood Forest - Coastal",9
+"13652_41_B","13652_41","B",6,"Boreal White Spruce-Fir-Hardwood Forest - Coastal",0
+"13652_41_C","13652_41","C",4,"Boreal White Spruce-Fir-Hardwood Forest - Coastal",2
+"13652_41_D","13652_41","D",87,"Boreal White Spruce-Fir-Hardwood Forest - Coastal",3
+"13652_41_E","13652_41","E",NA,"Boreal White Spruce-Fir-Hardwood Forest - Coastal",0
+"13652_41_Agriculture","13652_41","Agriculture",0,"Boreal White Spruce-Fir-Hardwood Forest - Coastal",10
+"13652_41_Developed","13652_41","Developed",0,"Boreal White Spruce-Fir-Hardwood Forest - Coastal",22
+"13652_41_Water","13652_41","Water",0,"Boreal White Spruce-Fir-Hardwood Forest - Coastal",0
+"13652_41_UN","13652_41","UN",0,"Boreal White Spruce-Fir-Hardwood Forest - Coastal",0
+"13652_41_UE","13652_41","UE",0,"Boreal White Spruce-Fir-Hardwood Forest - Coastal",30
+"13653_41_A","13653_41","A",24,"Boreal White Spruce-Fir-Hardwood Forest - Aspen-Birch",1
+"13653_41_B","13653_41","B",27,"Boreal White Spruce-Fir-Hardwood Forest - Aspen-Birch",9
+"13653_41_C","13653_41","C",22,"Boreal White Spruce-Fir-Hardwood Forest - Aspen-Birch",0
+"13653_41_D","13653_41","D",20,"Boreal White Spruce-Fir-Hardwood Forest - Aspen-Birch",0
+"13653_41_E","13653_41","E",7,"Boreal White Spruce-Fir-Hardwood Forest - Aspen-Birch",0
+"13653_41_Agriculture","13653_41","Agriculture",0,"Boreal White Spruce-Fir-Hardwood Forest - Aspen-Birch",60
+"13653_41_Developed","13653_41","Developed",0,"Boreal White Spruce-Fir-Hardwood Forest - Aspen-Birch",3
+"13653_41_Water","13653_41","Water",0,"Boreal White Spruce-Fir-Hardwood Forest - Aspen-Birch",0
+"13653_41_UN","13653_41","UN",0,"Boreal White Spruce-Fir-Hardwood Forest - Aspen-Birch",8
+"13653_41_UE","13653_41","UE",0,"Boreal White Spruce-Fir-Hardwood Forest - Aspen-Birch",17
+"13660_51_63_64_65_66_A","13660_51_63_64_65_66","A",3,"Laurentian-Acadian Pine-Hemlock-Hardwood Forest",0
+"13660_51_63_64_65_66_B","13660_51_63_64_65_66","B",16,"Laurentian-Acadian Pine-Hemlock-Hardwood Forest",1
+"13660_51_63_64_65_66_C","13660_51_63_64_65_66","C",39,"Laurentian-Acadian Pine-Hemlock-Hardwood Forest",0
+"13660_51_63_64_65_66_D","13660_51_63_64_65_66","D",42,"Laurentian-Acadian Pine-Hemlock-Hardwood Forest",54
+"13660_51_63_64_65_66_E","13660_51_63_64_65_66","E",NA,"Laurentian-Acadian Pine-Hemlock-Hardwood Forest",0
+"13660_51_63_64_65_66_Agriculture","13660_51_63_64_65_66","Agriculture",0,"Laurentian-Acadian Pine-Hemlock-Hardwood Forest",21
+"13660_51_63_64_65_66_Developed","13660_51_63_64_65_66","Developed",0,"Laurentian-Acadian Pine-Hemlock-Hardwood Forest",9
+"13660_51_63_64_65_66_Water","13660_51_63_64_65_66","Water",0,"Laurentian-Acadian Pine-Hemlock-Hardwood Forest",0
+"13660_51_63_64_65_66_UN","13660_51_63_64_65_66","UN",0,"Laurentian-Acadian Pine-Hemlock-Hardwood Forest",0
+"13660_51_63_64_65_66_UE","13660_51_63_64_65_66","UE",0,"Laurentian-Acadian Pine-Hemlock-Hardwood Forest",10
+"13700_53_61_62_A","13700_53_61_62","A",9,"Appalachian (Hemlock-)Northern Hardwood Forest",0
+"13700_53_61_62_B","13700_53_61_62","B",14,"Appalachian (Hemlock-)Northern Hardwood Forest",5
+"13700_53_61_62_C","13700_53_61_62","C",9,"Appalachian (Hemlock-)Northern Hardwood Forest",21
+"13700_53_61_62_D","13700_53_61_62","D",68,"Appalachian (Hemlock-)Northern Hardwood Forest",0
+"13700_53_61_62_E","13700_53_61_62","E",NA,"Appalachian (Hemlock-)Northern Hardwood Forest",0
+"13700_53_61_62_Agriculture","13700_53_61_62","Agriculture",0,"Appalachian (Hemlock-)Northern Hardwood Forest",0
+"13700_53_61_62_Developed","13700_53_61_62","Developed",0,"Appalachian (Hemlock-)Northern Hardwood Forest",51
+"13700_53_61_62_Water","13700_53_61_62","Water",0,"Appalachian (Hemlock-)Northern Hardwood Forest",0
+"13700_53_61_62_UN","13700_53_61_62","UN",0,"Appalachian (Hemlock-)Northern Hardwood Forest",0
+"13700_53_61_62_UE","13700_53_61_62","UE",0,"Appalachian (Hemlock-)Northern Hardwood Forest",21
+"13850_31_39_40_42_A","13850_31_39_40_42","A",16,"Western Great Plains Wooded Draw and Ravine",0
+"13850_31_39_40_42_B","13850_31_39_40_42","B",29,"Western Great Plains Wooded Draw and Ravine",0
+"13850_31_39_40_42_C","13850_31_39_40_42","C",55,"Western Great Plains Wooded Draw and Ravine",12
+"13850_31_39_40_42_D","13850_31_39_40_42","D",NA,"Western Great Plains Wooded Draw and Ravine",0
+"13850_31_39_40_42_E","13850_31_39_40_42","E",NA,"Western Great Plains Wooded Draw and Ravine",0
+"13850_31_39_40_42_Agriculture","13850_31_39_40_42","Agriculture",0,"Western Great Plains Wooded Draw and Ravine",63
+"13850_31_39_40_42_Developed","13850_31_39_40_42","Developed",0,"Western Great Plains Wooded Draw and Ravine",8
+"13850_31_39_40_42_Water","13850_31_39_40_42","Water",0,"Western Great Plains Wooded Draw and Ravine",0
+"13850_31_39_40_42_UN","13850_31_39_40_42","UN",0,"Western Great Plains Wooded Draw and Ravine",5
+"13850_31_39_40_42_UE","13850_31_39_40_42","UE",0,"Western Great Plains Wooded Draw and Ravine",10
+"13940_39_40_41_A","13940_39_40_41","A",22,"North-Central Interior Oak Savanna",5
+"13940_39_40_41_B","13940_39_40_41","B",62,"North-Central Interior Oak Savanna",10
+"13940_39_40_41_C","13940_39_40_41","C",14,"North-Central Interior Oak Savanna",12
+"13940_39_40_41_D","13940_39_40_41","D",2,"North-Central Interior Oak Savanna",0
+"13940_39_40_41_E","13940_39_40_41","E",NA,"North-Central Interior Oak Savanna",0
+"13940_39_40_41_Agriculture","13940_39_40_41","Agriculture",0,"North-Central Interior Oak Savanna",42
+"13940_39_40_41_Developed","13940_39_40_41","Developed",0,"North-Central Interior Oak Savanna",15
+"13940_39_40_41_Water","13940_39_40_41","Water",0,"North-Central Interior Oak Savanna",0
+"13940_39_40_41_UN","13940_39_40_41","UN",0,"North-Central Interior Oak Savanna",0
+"13940_39_40_41_UE","13940_39_40_41","UE",0,"North-Central Interior Oak Savanna",13
+"13940_42_A","13940_42","A",22,"North-Central Interior Oak Savanna",0
+"13940_42_B","13940_42","B",63,"North-Central Interior Oak Savanna",5
+"13940_42_C","13940_42","C",13,"North-Central Interior Oak Savanna",10
+"13940_42_D","13940_42","D",2,"North-Central Interior Oak Savanna",0
+"13940_42_E","13940_42","E",NA,"North-Central Interior Oak Savanna",0
+"13940_42_Agriculture","13940_42","Agriculture",0,"North-Central Interior Oak Savanna",56
+"13940_42_Developed","13940_42","Developed",0,"North-Central Interior Oak Savanna",12
+"13940_42_Water","13940_42","Water",0,"North-Central Interior Oak Savanna",0
+"13940_42_UN","13940_42","UN",0,"North-Central Interior Oak Savanna",0
+"13940_42_UE","13940_42","UE",0,"North-Central Interior Oak Savanna",14
+"13940_44_49_A","13940_44_49","A",20,"North-Central Interior Oak Savanna",0
+"13940_44_49_B","13940_44_49","B",56,"North-Central Interior Oak Savanna",2
+"13940_44_49_C","13940_44_49","C",12,"North-Central Interior Oak Savanna",17
+"13940_44_49_D","13940_44_49","D",12,"North-Central Interior Oak Savanna",0
+"13940_44_49_E","13940_44_49","E",NA,"North-Central Interior Oak Savanna",0
+"13940_44_49_Agriculture","13940_44_49","Agriculture",0,"North-Central Interior Oak Savanna",51
+"13940_44_49_Developed","13940_44_49","Developed",0,"North-Central Interior Oak Savanna",16
+"13940_44_49_Water","13940_44_49","Water",0,"North-Central Interior Oak Savanna",0
+"13940_44_49_UN","13940_44_49","UN",0,"North-Central Interior Oak Savanna",0
+"13940_44_49_UE","13940_44_49","UE",0,"North-Central Interior Oak Savanna",10
+"13940_50_51_A","13940_50_51","A",7,"North-Central Interior Oak Savanna",0
+"13940_50_51_B","13940_50_51","B",16,"North-Central Interior Oak Savanna",0
+"13940_50_51_C","13940_50_51","C",64,"North-Central Interior Oak Savanna",7
+"13940_50_51_D","13940_50_51","D",12,"North-Central Interior Oak Savanna",17
+"13940_50_51_E","13940_50_51","E",1,"North-Central Interior Oak Savanna",0
+"13940_50_51_Agriculture","13940_50_51","Agriculture",0,"North-Central Interior Oak Savanna",48
+"13940_50_51_Developed","13940_50_51","Developed",0,"North-Central Interior Oak Savanna",10
+"13940_50_51_Water","13940_50_51","Water",0,"North-Central Interior Oak Savanna",0
+"13940_50_51_UN","13940_50_51","UN",0,"North-Central Interior Oak Savanna",0
+"13940_50_51_UE","13940_50_51","UE",0,"North-Central Interior Oak Savanna",15
+"13940_52_A","13940_52","A",21,"North-Central Interior Oak Savanna",0
+"13940_52_B","13940_52","B",56,"North-Central Interior Oak Savanna",1
+"13940_52_C","13940_52","C",12,"North-Central Interior Oak Savanna",7
+"13940_52_D","13940_52","D",11,"North-Central Interior Oak Savanna",0
+"13940_52_E","13940_52","E",NA,"North-Central Interior Oak Savanna",0
+"13940_52_Agriculture","13940_52","Agriculture",0,"North-Central Interior Oak Savanna",63
+"13940_52_Developed","13940_52","Developed",0,"North-Central Interior Oak Savanna",14
+"13940_52_Water","13940_52","Water",0,"North-Central Interior Oak Savanna",0
+"13940_52_UN","13940_52","UN",0,"North-Central Interior Oak Savanna",0
+"13940_52_UE","13940_52","UE",0,"North-Central Interior Oak Savanna",12
+"13950_41_42_43_49_52_A","13950_41_42_43_49_52","A",32,"North-Central Oak Barrens",0
+"13950_41_42_43_49_52_B","13950_41_42_43_49_52","B",63,"North-Central Oak Barrens",5
+"13950_41_42_43_49_52_C","13950_41_42_43_49_52","C",3,"North-Central Oak Barrens",10
+"13950_41_42_43_49_52_D","13950_41_42_43_49_52","D",2,"North-Central Oak Barrens",0
+"13950_41_42_43_49_52_E","13950_41_42_43_49_52","E",NA,"North-Central Oak Barrens",0
+"13950_41_42_43_49_52_Agriculture","13950_41_42_43_49_52","Agriculture",0,"North-Central Oak Barrens",45
+"13950_41_42_43_49_52_Developed","13950_41_42_43_49_52","Developed",0,"North-Central Oak Barrens",23
+"13950_41_42_43_49_52_Water","13950_41_42_43_49_52","Water",0,"North-Central Oak Barrens",0
+"13950_41_42_43_49_52_UN","13950_41_42_43_49_52","UN",0,"North-Central Oak Barrens",1
+"13950_41_42_43_49_52_UE","13950_41_42_43_49_52","UE",0,"North-Central Oak Barrens",13
+"13950_50_A","13950_50","A",8,"North-Central Oak Barrens",1
+"13950_50_B","13950_50","B",26,"North-Central Oak Barrens",0
+"13950_50_C","13950_50","C",61,"North-Central Oak Barrens",20
+"13950_50_D","13950_50","D",3,"North-Central Oak Barrens",17
+"13950_50_E","13950_50","E",2,"North-Central Oak Barrens",0
+"13950_50_Agriculture","13950_50","Agriculture",0,"North-Central Oak Barrens",28
+"13950_50_Developed","13950_50","Developed",0,"North-Central Oak Barrens",10
+"13950_50_Water","13950_50","Water",0,"North-Central Oak Barrens",0
+"13950_50_UN","13950_50","UN",0,"North-Central Oak Barrens",0
+"13950_50_UE","13950_50","UE",0,"North-Central Oak Barrens",21
+"13950_51_A","13950_51","A",9,"North-Central Oak Barrens",0
+"13950_51_B","13950_51","B",20,"North-Central Oak Barrens",0
+"13950_51_C","13950_51","C",66,"North-Central Oak Barrens",6
+"13950_51_D","13950_51","D",4,"North-Central Oak Barrens",13
+"13950_51_E","13950_51","E",1,"North-Central Oak Barrens",0
+"13950_51_Agriculture","13950_51","Agriculture",0,"North-Central Oak Barrens",35
+"13950_51_Developed","13950_51","Developed",0,"North-Central Oak Barrens",26
+"13950_51_Water","13950_51","Water",0,"North-Central Oak Barrens",0
+"13950_51_UN","13950_51","UN",0,"North-Central Oak Barrens",0
+"13950_51_UE","13950_51","UE",0,"North-Central Oak Barrens",16
+"14010_43_44_47_48_53_A","14010_43_44_47_48_53","A",58,"Central Interior Highlands Calcareous Glade and Barrens",0
+"14010_43_44_47_48_53_B","14010_43_44_47_48_53","B",7,"Central Interior Highlands Calcareous Glade and Barrens",0
+"14010_43_44_47_48_53_C","14010_43_44_47_48_53","C",23,"Central Interior Highlands Calcareous Glade and Barrens",0
+"14010_43_44_47_48_53_D","14010_43_44_47_48_53","D",10,"Central Interior Highlands Calcareous Glade and Barrens",0
+"14010_43_44_47_48_53_E","14010_43_44_47_48_53","E",2,"Central Interior Highlands Calcareous Glade and Barrens",0
+"14010_43_44_47_48_53_Agriculture","14010_43_44_47_48_53","Agriculture",0,"Central Interior Highlands Calcareous Glade and Barrens",47
+"14010_43_44_47_48_53_Developed","14010_43_44_47_48_53","Developed",0,"Central Interior Highlands Calcareous Glade and Barrens",8
+"14010_43_44_47_48_53_Water","14010_43_44_47_48_53","Water",0,"Central Interior Highlands Calcareous Glade and Barrens",0
+"14010_43_44_47_48_53_UN","14010_43_44_47_48_53","UN",0,"Central Interior Highlands Calcareous Glade and Barrens",31
+"14010_43_44_47_48_53_UE","14010_43_44_47_48_53","UE",0,"Central Interior Highlands Calcareous Glade and Barrens",12
+"14010_49_A","14010_49","A",58,"Central Interior Highlands Calcareous Glade and Barrens",0
+"14010_49_B","14010_49","B",7,"Central Interior Highlands Calcareous Glade and Barrens",0
+"14010_49_C","14010_49","C",24,"Central Interior Highlands Calcareous Glade and Barrens",0
+"14010_49_D","14010_49","D",10,"Central Interior Highlands Calcareous Glade and Barrens",0
+"14010_49_E","14010_49","E",1,"Central Interior Highlands Calcareous Glade and Barrens",0
+"14010_49_Agriculture","14010_49","Agriculture",0,"Central Interior Highlands Calcareous Glade and Barrens",31
+"14010_49_Developed","14010_49","Developed",0,"Central Interior Highlands Calcareous Glade and Barrens",6
+"14010_49_Water","14010_49","Water",0,"Central Interior Highlands Calcareous Glade and Barrens",0
+"14010_49_UN","14010_49","UN",0,"Central Interior Highlands Calcareous Glade and Barrens",51
+"14010_49_UE","14010_49","UE",0,"Central Interior Highlands Calcareous Glade and Barrens",9
+"14071_41_50_51_A","14071_41_50_51","A",9,"Laurentian Pine-Oak Barrens",2
+"14071_41_50_51_B","14071_41_50_51","B",1,"Laurentian Pine-Oak Barrens",0
+"14071_41_50_51_C","14071_41_50_51","C",26,"Laurentian Pine-Oak Barrens",3
+"14071_41_50_51_D","14071_41_50_51","D",62,"Laurentian Pine-Oak Barrens",32
+"14071_41_50_51_E","14071_41_50_51","E",2,"Laurentian Pine-Oak Barrens",13
+"14071_41_50_51_Agriculture","14071_41_50_51","Agriculture",0,"Laurentian Pine-Oak Barrens",19
+"14071_41_50_51_Developed","14071_41_50_51","Developed",0,"Laurentian Pine-Oak Barrens",9
+"14071_41_50_51_Water","14071_41_50_51","Water",0,"Laurentian Pine-Oak Barrens",0
+"14071_41_50_51_UN","14071_41_50_51","UN",0,"Laurentian Pine-Oak Barrens",0
+"14071_41_50_51_UE","14071_41_50_51","UE",0,"Laurentian Pine-Oak Barrens",18
+"14072_41_50_51_A","14072_41_50_51","A",14,"Laurentian Pine-Oak Barrens - Jack Pine",2
+"14072_41_50_51_B","14072_41_50_51","B",23,"Laurentian Pine-Oak Barrens - Jack Pine",0
+"14072_41_50_51_C","14072_41_50_51","C",49,"Laurentian Pine-Oak Barrens - Jack Pine",20
+"14072_41_50_51_D","14072_41_50_51","D",14,"Laurentian Pine-Oak Barrens - Jack Pine",0
+"14072_41_50_51_E","14072_41_50_51","E",NA,"Laurentian Pine-Oak Barrens - Jack Pine",0
+"14072_41_50_51_Agriculture","14072_41_50_51","Agriculture",0,"Laurentian Pine-Oak Barrens - Jack Pine",41
+"14072_41_50_51_Developed","14072_41_50_51","Developed",0,"Laurentian Pine-Oak Barrens - Jack Pine",24
+"14072_41_50_51_Water","14072_41_50_51","Water",0,"Laurentian Pine-Oak Barrens - Jack Pine",0
+"14072_41_50_51_UN","14072_41_50_51","UN",0,"Laurentian Pine-Oak Barrens - Jack Pine",0
+"14072_41_50_51_UE","14072_41_50_51","UE",0,"Laurentian Pine-Oak Barrens - Jack Pine",10
+"14110_49_51_52_A","14110_49_51_52","A",46,"Great Lakes Wet-Mesic Lakeplain Prairie",0
+"14110_49_51_52_B","14110_49_51_52","B",27,"Great Lakes Wet-Mesic Lakeplain Prairie",0
+"14110_49_51_52_C","14110_49_51_52","C",27,"Great Lakes Wet-Mesic Lakeplain Prairie",11
+"14110_49_51_52_D","14110_49_51_52","D",NA,"Great Lakes Wet-Mesic Lakeplain Prairie",0
+"14110_49_51_52_E","14110_49_51_52","E",NA,"Great Lakes Wet-Mesic Lakeplain Prairie",0
+"14110_49_51_52_Agriculture","14110_49_51_52","Agriculture",0,"Great Lakes Wet-Mesic Lakeplain Prairie",55
+"14110_49_51_52_Developed","14110_49_51_52","Developed",0,"Great Lakes Wet-Mesic Lakeplain Prairie",13
+"14110_49_51_52_Water","14110_49_51_52","Water",0,"Great Lakes Wet-Mesic Lakeplain Prairie",0
+"14110_49_51_52_UN","14110_49_51_52","UN",0,"Great Lakes Wet-Mesic Lakeplain Prairie",0
+"14110_49_51_52_UE","14110_49_51_52","UE",0,"Great Lakes Wet-Mesic Lakeplain Prairie",19
+"14120_39_40_41_42_43_50_51_A","14120_39_40_41_42_43_50_51","A",80,"North-Central Interior Sand and Gravel Tallgrass Prairie",1
+"14120_39_40_41_42_43_50_51_B","14120_39_40_41_42_43_50_51","B",16,"North-Central Interior Sand and Gravel Tallgrass Prairie",0
+"14120_39_40_41_42_43_50_51_C","14120_39_40_41_42_43_50_51","C",4,"North-Central Interior Sand and Gravel Tallgrass Prairie",0
+"14120_39_40_41_42_43_50_51_D","14120_39_40_41_42_43_50_51","D",NA,"North-Central Interior Sand and Gravel Tallgrass Prairie",0
+"14120_39_40_41_42_43_50_51_E","14120_39_40_41_42_43_50_51","E",NA,"North-Central Interior Sand and Gravel Tallgrass Prairie",0
+"14120_39_40_41_42_43_50_51_Agriculture","14120_39_40_41_42_43_50_51","Agriculture",0,"North-Central Interior Sand and Gravel Tallgrass Prairie",63
+"14120_39_40_41_42_43_50_51_Developed","14120_39_40_41_42_43_50_51","Developed",0,"North-Central Interior Sand and Gravel Tallgrass Prairie",9
+"14120_39_40_41_42_43_50_51_Water","14120_39_40_41_42_43_50_51","Water",0,"North-Central Interior Sand and Gravel Tallgrass Prairie",0
+"14120_39_40_41_42_43_50_51_UN","14120_39_40_41_42_43_50_51","UN",0,"North-Central Interior Sand and Gravel Tallgrass Prairie",10
+"14120_39_40_41_42_43_50_51_UE","14120_39_40_41_42_43_50_51","UE",0,"North-Central Interior Sand and Gravel Tallgrass Prairie",15
+"14120_49_A","14120_49","A",80,"North-Central Interior Sand and Gravel Tallgrass Prairie",0
+"14120_49_B","14120_49","B",16,"North-Central Interior Sand and Gravel Tallgrass Prairie",0
+"14120_49_C","14120_49","C",4,"North-Central Interior Sand and Gravel Tallgrass Prairie",0
+"14120_49_D","14120_49","D",NA,"North-Central Interior Sand and Gravel Tallgrass Prairie",0
+"14120_49_E","14120_49","E",NA,"North-Central Interior Sand and Gravel Tallgrass Prairie",0
+"14120_49_Agriculture","14120_49","Agriculture",0,"North-Central Interior Sand and Gravel Tallgrass Prairie",42
+"14120_49_Developed","14120_49","Developed",0,"North-Central Interior Sand and Gravel Tallgrass Prairie",30
+"14120_49_Water","14120_49","Water",0,"North-Central Interior Sand and Gravel Tallgrass Prairie",0
+"14120_49_UN","14120_49","UN",0,"North-Central Interior Sand and Gravel Tallgrass Prairie",14
+"14120_49_UE","14120_49","UE",0,"North-Central Interior Sand and Gravel Tallgrass Prairie",10
+"14120_52_A","14120_52","A",81,"North-Central Interior Sand and Gravel Tallgrass Prairie",0
+"14120_52_B","14120_52","B",16,"North-Central Interior Sand and Gravel Tallgrass Prairie",0
+"14120_52_C","14120_52","C",3,"North-Central Interior Sand and Gravel Tallgrass Prairie",0
+"14120_52_D","14120_52","D",NA,"North-Central Interior Sand and Gravel Tallgrass Prairie",0
+"14120_52_E","14120_52","E",NA,"North-Central Interior Sand and Gravel Tallgrass Prairie",0
+"14120_52_Agriculture","14120_52","Agriculture",0,"North-Central Interior Sand and Gravel Tallgrass Prairie",50
+"14120_52_Developed","14120_52","Developed",0,"North-Central Interior Sand and Gravel Tallgrass Prairie",19
+"14120_52_Water","14120_52","Water",0,"North-Central Interior Sand and Gravel Tallgrass Prairie",0
+"14120_52_UN","14120_52","UN",0,"North-Central Interior Sand and Gravel Tallgrass Prairie",13
+"14120_52_UE","14120_52","UE",0,"North-Central Interior Sand and Gravel Tallgrass Prairie",15
+"14130_47_A","14130_47","A",13,"Bluegrass Savanna and Woodland",0
+"14130_47_B","14130_47","B",23,"Bluegrass Savanna and Woodland",0
+"14130_47_C","14130_47","C",28,"Bluegrass Savanna and Woodland",0
+"14130_47_D","14130_47","D",24,"Bluegrass Savanna and Woodland",19
+"14130_47_E","14130_47","E",12,"Bluegrass Savanna and Woodland",0
+"14130_47_Agriculture","14130_47","Agriculture",0,"Bluegrass Savanna and Woodland",67
+"14130_47_Developed","14130_47","Developed",0,"Bluegrass Savanna and Woodland",6
+"14130_47_Water","14130_47","Water",0,"Bluegrass Savanna and Woodland",0
+"14130_47_UN","14130_47","UN",0,"Bluegrass Savanna and Woodland",0
+"14130_47_UE","14130_47","UE",0,"Bluegrass Savanna and Woodland",6
+"14180_47_A","14180_47","A",72,"Pennyroyal Karst Plain Prairie and Barrens",0
+"14180_47_B","14180_47","B",4,"Pennyroyal Karst Plain Prairie and Barrens",0
+"14180_47_C","14180_47","C",20,"Pennyroyal Karst Plain Prairie and Barrens",5
+"14180_47_D","14180_47","D",4,"Pennyroyal Karst Plain Prairie and Barrens",0
+"14180_47_E","14180_47","E",NA,"Pennyroyal Karst Plain Prairie and Barrens",0
+"14180_47_Agriculture","14180_47","Agriculture",0,"Pennyroyal Karst Plain Prairie and Barrens",37
+"14180_47_Developed","14180_47","Developed",0,"Pennyroyal Karst Plain Prairie and Barrens",57
+"14180_47_Water","14180_47","Water",0,"Pennyroyal Karst Plain Prairie and Barrens",0
+"14180_47_UN","14180_47","UN",0,"Pennyroyal Karst Plain Prairie and Barrens",0
+"14180_47_UE","14180_47","UE",0,"Pennyroyal Karst Plain Prairie and Barrens",0
+"14200_39_40_42_A","14200_39_40_42","A",31,"Northern Tallgrass Prairie",0
+"14200_39_40_42_B","14200_39_40_42","B",59,"Northern Tallgrass Prairie",2
+"14200_39_40_42_C","14200_39_40_42","C",8,"Northern Tallgrass Prairie",0
+"14200_39_40_42_D","14200_39_40_42","D",2,"Northern Tallgrass Prairie",0
+"14200_39_40_42_E","14200_39_40_42","E",NA,"Northern Tallgrass Prairie",0
+"14200_39_40_42_Agriculture","14200_39_40_42","Agriculture",0,"Northern Tallgrass Prairie",81
+"14200_39_40_42_Developed","14200_39_40_42","Developed",0,"Northern Tallgrass Prairie",5
+"14200_39_40_42_Water","14200_39_40_42","Water",0,"Northern Tallgrass Prairie",0
+"14200_39_40_42_UN","14200_39_40_42","UN",0,"Northern Tallgrass Prairie",0
+"14200_39_40_42_UE","14200_39_40_42","UE",0,"Northern Tallgrass Prairie",9
+"14200_41_A","14200_41","A",40,"Northern Tallgrass Prairie",0
+"14200_41_B","14200_41","B",58,"Northern Tallgrass Prairie",3
+"14200_41_C","14200_41","C",2,"Northern Tallgrass Prairie",0
+"14200_41_D","14200_41","D",NA,"Northern Tallgrass Prairie",0
+"14200_41_E","14200_41","E",NA,"Northern Tallgrass Prairie",0
+"14200_41_Agriculture","14200_41","Agriculture",0,"Northern Tallgrass Prairie",71
+"14200_41_Developed","14200_41","Developed",0,"Northern Tallgrass Prairie",7
+"14200_41_Water","14200_41","Water",0,"Northern Tallgrass Prairie",0
+"14200_41_UN","14200_41","UN",0,"Northern Tallgrass Prairie",4
+"14200_41_UE","14200_41","UE",0,"Northern Tallgrass Prairie",12
+"14210_31_38_42_43_44_50_51_A","14210_31_38_42_43_44_50_51","A",40,"Central Tallgrass Prairie",3
+"14210_31_38_42_43_44_50_51_B","14210_31_38_42_43_44_50_51","B",58,"Central Tallgrass Prairie",0
+"14210_31_38_42_43_44_50_51_C","14210_31_38_42_43_44_50_51","C",2,"Central Tallgrass Prairie",0
+"14210_31_38_42_43_44_50_51_D","14210_31_38_42_43_44_50_51","D",NA,"Central Tallgrass Prairie",0
+"14210_31_38_42_43_44_50_51_E","14210_31_38_42_43_44_50_51","E",NA,"Central Tallgrass Prairie",0
+"14210_31_38_42_43_44_50_51_Agriculture","14210_31_38_42_43_44_50_51","Agriculture",0,"Central Tallgrass Prairie",71
+"14210_31_38_42_43_44_50_51_Developed","14210_31_38_42_43_44_50_51","Developed",0,"Central Tallgrass Prairie",7
+"14210_31_38_42_43_44_50_51_Water","14210_31_38_42_43_44_50_51","Water",0,"Central Tallgrass Prairie",0
+"14210_31_38_42_43_44_50_51_UN","14210_31_38_42_43_44_50_51","UN",0,"Central Tallgrass Prairie",8
+"14210_31_38_42_43_44_50_51_UE","14210_31_38_42_43_44_50_51","UE",0,"Central Tallgrass Prairie",9
+"14210_49_52_A","14210_49_52","A",40,"Central Tallgrass Prairie",0
+"14210_49_52_B","14210_49_52","B",58,"Central Tallgrass Prairie",0
+"14210_49_52_C","14210_49_52","C",2,"Central Tallgrass Prairie",0
+"14210_49_52_D","14210_49_52","D",NA,"Central Tallgrass Prairie",0
+"14210_49_52_E","14210_49_52","E",NA,"Central Tallgrass Prairie",0
+"14210_49_52_Agriculture","14210_49_52","Agriculture",0,"Central Tallgrass Prairie",76
+"14210_49_52_Developed","14210_49_52","Developed",0,"Central Tallgrass Prairie",11
+"14210_49_52_Water","14210_49_52","Water",0,"Central Tallgrass Prairie",0
+"14210_49_52_UN","14210_49_52","UN",0,"Central Tallgrass Prairie",5
+"14210_49_52_UE","14210_49_52","UE",0,"Central Tallgrass Prairie",5
+"14230_38_A","14230_38","A",96,"Southeastern Great Plains Tallgrass Prairie",49
+"14230_38_B","14230_38","B",3,"Southeastern Great Plains Tallgrass Prairie",0
+"14230_38_C","14230_38","C",1,"Southeastern Great Plains Tallgrass Prairie",9
+"14230_38_D","14230_38","D",NA,"Southeastern Great Plains Tallgrass Prairie",0
+"14230_38_E","14230_38","E",NA,"Southeastern Great Plains Tallgrass Prairie",0
+"14230_38_Agriculture","14230_38","Agriculture",0,"Southeastern Great Plains Tallgrass Prairie",27
+"14230_38_Developed","14230_38","Developed",0,"Southeastern Great Plains Tallgrass Prairie",5
+"14230_38_Water","14230_38","Water",0,"Southeastern Great Plains Tallgrass Prairie",0
+"14230_38_UN","14230_38","UN",0,"Southeastern Great Plains Tallgrass Prairie",0
+"14230_38_UE","14230_38","UE",0,"Southeastern Great Plains Tallgrass Prairie",8
+"14230_43_44_A","14230_43_44","A",96,"Southeastern Great Plains Tallgrass Prairie",12
+"14230_43_44_B","14230_43_44","B",3,"Southeastern Great Plains Tallgrass Prairie",0
+"14230_43_44_C","14230_43_44","C",1,"Southeastern Great Plains Tallgrass Prairie",24
+"14230_43_44_D","14230_43_44","D",NA,"Southeastern Great Plains Tallgrass Prairie",0
+"14230_43_44_E","14230_43_44","E",NA,"Southeastern Great Plains Tallgrass Prairie",0
+"14230_43_44_Agriculture","14230_43_44","Agriculture",0,"Southeastern Great Plains Tallgrass Prairie",26
+"14230_43_44_Developed","14230_43_44","Developed",0,"Southeastern Great Plains Tallgrass Prairie",24
+"14230_43_44_Water","14230_43_44","Water",0,"Southeastern Great Plains Tallgrass Prairie",0
+"14230_43_44_UN","14230_43_44","UN",0,"Southeastern Great Plains Tallgrass Prairie",0
+"14230_43_44_UE","14230_43_44","UE",0,"Southeastern Great Plains Tallgrass Prairie",11
+"14440_41_50_51_A","14440_41_50_51","A",15,"Eastern Boreal Floodplain",0
+"14440_41_50_51_B","14440_41_50_51","B",35,"Eastern Boreal Floodplain",1
+"14440_41_50_51_C","14440_41_50_51","C",37,"Eastern Boreal Floodplain",12
+"14440_41_50_51_D","14440_41_50_51","D",13,"Eastern Boreal Floodplain",0
+"14440_41_50_51_E","14440_41_50_51","E",NA,"Eastern Boreal Floodplain",0
+"14440_41_50_51_Agriculture","14440_41_50_51","Agriculture",0,"Eastern Boreal Floodplain",17
+"14440_41_50_51_Developed","14440_41_50_51","Developed",0,"Eastern Boreal Floodplain",0
+"14440_41_50_51_Water","14440_41_50_51","Water",0,"Eastern Boreal Floodplain",0
+"14440_41_50_51_UN","14440_41_50_51","UN",0,"Eastern Boreal Floodplain",63
+"14440_41_50_51_UE","14440_41_50_51","UE",0,"Eastern Boreal Floodplain",3
+"14660_49_A","14660_49","A",26,"Great Lakes Wooded Dune and Swale",0
+"14660_49_B","14660_49","B",37,"Great Lakes Wooded Dune and Swale",4
+"14660_49_C","14660_49","C",37,"Great Lakes Wooded Dune and Swale",23
+"14660_49_D","14660_49","D",NA,"Great Lakes Wooded Dune and Swale",0
+"14660_49_E","14660_49","E",NA,"Great Lakes Wooded Dune and Swale",0
+"14660_49_Agriculture","14660_49","Agriculture",0,"Great Lakes Wooded Dune and Swale",3
+"14660_49_Developed","14660_49","Developed",0,"Great Lakes Wooded Dune and Swale",59
+"14660_49_Water","14660_49","Water",0,"Great Lakes Wooded Dune and Swale",0
+"14660_49_UN","14660_49","UN",0,"Great Lakes Wooded Dune and Swale",0
+"14660_49_UE","14660_49","UE",0,"Great Lakes Wooded Dune and Swale",7
+"14660_50_51_A","14660_50_51","A",23,"Great Lakes Wooded Dune and Swale",2
+"14660_50_51_B","14660_50_51","B",23,"Great Lakes Wooded Dune and Swale",0
+"14660_50_51_C","14660_50_51","C",27,"Great Lakes Wooded Dune and Swale",53
+"14660_50_51_D","14660_50_51","D",27,"Great Lakes Wooded Dune and Swale",4
+"14660_50_51_E","14660_50_51","E",NA,"Great Lakes Wooded Dune and Swale",0
+"14660_50_51_Agriculture","14660_50_51","Agriculture",0,"Great Lakes Wooded Dune and Swale",4
+"14660_50_51_Developed","14660_50_51","Developed",0,"Great Lakes Wooded Dune and Swale",15
+"14660_50_51_Water","14660_50_51","Water",0,"Great Lakes Wooded Dune and Swale",0
+"14660_50_51_UN","14660_50_51","UN",0,"Great Lakes Wooded Dune and Swale",0
+"14660_50_51_UE","14660_50_51","UE",0,"Great Lakes Wooded Dune and Swale",18
+"14690_31_39_40_43_A","14690_31_39_40_43","A",14,"Eastern Great Plains Floodplain Systems",0
+"14690_31_39_40_43_B","14690_31_39_40_43","B",30,"Eastern Great Plains Floodplain Systems",11
+"14690_31_39_40_43_C","14690_31_39_40_43","C",41,"Eastern Great Plains Floodplain Systems",0
+"14690_31_39_40_43_D","14690_31_39_40_43","D",15,"Eastern Great Plains Floodplain Systems",0
+"14690_31_39_40_43_E","14690_31_39_40_43","E",NA,"Eastern Great Plains Floodplain Systems",0
+"14690_31_39_40_43_Agriculture","14690_31_39_40_43","Agriculture",0,"Eastern Great Plains Floodplain Systems",52
+"14690_31_39_40_43_Developed","14690_31_39_40_43","Developed",0,"Eastern Great Plains Floodplain Systems",4
+"14690_31_39_40_43_Water","14690_31_39_40_43","Water",0,"Eastern Great Plains Floodplain Systems",0
+"14690_31_39_40_43_UN","14690_31_39_40_43","UN",0,"Eastern Great Plains Floodplain Systems",18
+"14690_31_39_40_43_UE","14690_31_39_40_43","UE",0,"Eastern Great Plains Floodplain Systems",13
+"14690_38_42_49_A","14690_38_42_49","A",14,"Eastern Great Plains Floodplain Systems",0
+"14690_38_42_49_B","14690_38_42_49","B",29,"Eastern Great Plains Floodplain Systems",13
+"14690_38_42_49_C","14690_38_42_49","C",42,"Eastern Great Plains Floodplain Systems",0
+"14690_38_42_49_D","14690_38_42_49","D",15,"Eastern Great Plains Floodplain Systems",0
+"14690_38_42_49_E","14690_38_42_49","E",NA,"Eastern Great Plains Floodplain Systems",0
+"14690_38_42_49_Agriculture","14690_38_42_49","Agriculture",0,"Eastern Great Plains Floodplain Systems",61
+"14690_38_42_49_Developed","14690_38_42_49","Developed",0,"Eastern Great Plains Floodplain Systems",5
+"14690_38_42_49_Water","14690_38_42_49","Water",0,"Eastern Great Plains Floodplain Systems",0
+"14690_38_42_49_UN","14690_38_42_49","UN",0,"Eastern Great Plains Floodplain Systems",6
+"14690_38_42_49_UE","14690_38_42_49","UE",0,"Eastern Great Plains Floodplain Systems",13
+"14710_41_50_A","14710_41_50","A",15,"Central Interior and Appalachian Floodplain Systems",0
+"14710_41_50_B","14710_41_50","B",23,"Central Interior and Appalachian Floodplain Systems",4
+"14710_41_50_C","14710_41_50","C",45,"Central Interior and Appalachian Floodplain Systems",27
+"14710_41_50_D","14710_41_50","D",17,"Central Interior and Appalachian Floodplain Systems",0
+"14710_41_50_E","14710_41_50","E",NA,"Central Interior and Appalachian Floodplain Systems",0
+"14710_41_50_Agriculture","14710_41_50","Agriculture",0,"Central Interior and Appalachian Floodplain Systems",6
+"14710_41_50_Developed","14710_41_50","Developed",0,"Central Interior and Appalachian Floodplain Systems",3
+"14710_41_50_Water","14710_41_50","Water",0,"Central Interior and Appalachian Floodplain Systems",0
+"14710_41_50_UN","14710_41_50","UN",0,"Central Interior and Appalachian Floodplain Systems",48
+"14710_41_50_UE","14710_41_50","UE",0,"Central Interior and Appalachian Floodplain Systems",9
+"14710_42_43_A","14710_42_43","A",5,"Central Interior and Appalachian Floodplain Systems",2
+"14710_42_43_B","14710_42_43","B",23,"Central Interior and Appalachian Floodplain Systems",0
+"14710_42_43_C","14710_42_43","C",40,"Central Interior and Appalachian Floodplain Systems",0
+"14710_42_43_D","14710_42_43","D",32,"Central Interior and Appalachian Floodplain Systems",15
+"14710_42_43_E","14710_42_43","E",NA,"Central Interior and Appalachian Floodplain Systems",0
+"14710_42_43_Agriculture","14710_42_43","Agriculture",0,"Central Interior and Appalachian Floodplain Systems",59
+"14710_42_43_Developed","14710_42_43","Developed",0,"Central Interior and Appalachian Floodplain Systems",5
+"14710_42_43_Water","14710_42_43","Water",0,"Central Interior and Appalachian Floodplain Systems",0
+"14710_42_43_UN","14710_42_43","UN",0,"Central Interior and Appalachian Floodplain Systems",2
+"14710_42_43_UE","14710_42_43","UE",0,"Central Interior and Appalachian Floodplain Systems",14
+"14710_44_A","14710_44","A",5,"Central Interior and Appalachian Floodplain Systems",7
+"14710_44_B","14710_44","B",23,"Central Interior and Appalachian Floodplain Systems",0
+"14710_44_C","14710_44","C",40,"Central Interior and Appalachian Floodplain Systems",0
+"14710_44_D","14710_44","D",32,"Central Interior and Appalachian Floodplain Systems",21
+"14710_44_E","14710_44","E",NA,"Central Interior and Appalachian Floodplain Systems",0
+"14710_44_Agriculture","14710_44","Agriculture",0,"Central Interior and Appalachian Floodplain Systems",50
+"14710_44_Developed","14710_44","Developed",0,"Central Interior and Appalachian Floodplain Systems",4
+"14710_44_Water","14710_44","Water",0,"Central Interior and Appalachian Floodplain Systems",0
+"14710_44_UN","14710_44","UN",0,"Central Interior and Appalachian Floodplain Systems",0
+"14710_44_UE","14710_44","UE",0,"Central Interior and Appalachian Floodplain Systems",14
+"14710_47_48_53_54_57_59_60_61_63_A","14710_47_48_53_54_57_59_60_61_63","A",9,"Central Interior and Appalachian Floodplain Systems",0
+"14710_47_48_53_54_57_59_60_61_63_B","14710_47_48_53_54_57_59_60_61_63","B",25,"Central Interior and Appalachian Floodplain Systems",0
+"14710_47_48_53_54_57_59_60_61_63_C","14710_47_48_53_54_57_59_60_61_63","C",6,"Central Interior and Appalachian Floodplain Systems",26
+"14710_47_48_53_54_57_59_60_61_63_D","14710_47_48_53_54_57_59_60_61_63","D",12,"Central Interior and Appalachian Floodplain Systems",0
+"14710_47_48_53_54_57_59_60_61_63_E","14710_47_48_53_54_57_59_60_61_63","E",48,"Central Interior and Appalachian Floodplain Systems",0
+"14710_47_48_53_54_57_59_60_61_63_Agriculture","14710_47_48_53_54_57_59_60_61_63","Agriculture",0,"Central Interior and Appalachian Floodplain Systems",39
+"14710_47_48_53_54_57_59_60_61_63_Developed","14710_47_48_53_54_57_59_60_61_63","Developed",0,"Central Interior and Appalachian Floodplain Systems",17
+"14710_47_48_53_54_57_59_60_61_63_Water","14710_47_48_53_54_57_59_60_61_63","Water",0,"Central Interior and Appalachian Floodplain Systems",0
+"14710_47_48_53_54_57_59_60_61_63_UN","14710_47_48_53_54_57_59_60_61_63","UN",0,"Central Interior and Appalachian Floodplain Systems",3
+"14710_47_48_53_54_57_59_60_61_63_UE","14710_47_48_53_54_57_59_60_61_63","UE",0,"Central Interior and Appalachian Floodplain Systems",11
+"14710_49_52_A","14710_49_52","A",15,"Central Interior and Appalachian Floodplain Systems",0
+"14710_49_52_B","14710_49_52","B",23,"Central Interior and Appalachian Floodplain Systems",0
+"14710_49_52_C","14710_49_52","C",45,"Central Interior and Appalachian Floodplain Systems",17
+"14710_49_52_D","14710_49_52","D",17,"Central Interior and Appalachian Floodplain Systems",0
+"14710_49_52_E","14710_49_52","E",NA,"Central Interior and Appalachian Floodplain Systems",0
+"14710_49_52_Agriculture","14710_49_52","Agriculture",0,"Central Interior and Appalachian Floodplain Systems",50
+"14710_49_52_Developed","14710_49_52","Developed",0,"Central Interior and Appalachian Floodplain Systems",10
+"14710_49_52_Water","14710_49_52","Water",0,"Central Interior and Appalachian Floodplain Systems",0
+"14710_49_52_UN","14710_49_52","UN",0,"Central Interior and Appalachian Floodplain Systems",4
+"14710_49_52_UE","14710_49_52","UE",0,"Central Interior and Appalachian Floodplain Systems",16
+"14710_51_62_A","14710_51_62","A",15,"Central Interior and Appalachian Floodplain Systems",0
+"14710_51_62_B","14710_51_62","B",23,"Central Interior and Appalachian Floodplain Systems",1
+"14710_51_62_C","14710_51_62","C",44,"Central Interior and Appalachian Floodplain Systems",37
+"14710_51_62_D","14710_51_62","D",18,"Central Interior and Appalachian Floodplain Systems",0
+"14710_51_62_E","14710_51_62","E",NA,"Central Interior and Appalachian Floodplain Systems",0
+"14710_51_62_Agriculture","14710_51_62","Agriculture",0,"Central Interior and Appalachian Floodplain Systems",6
+"14710_51_62_Developed","14710_51_62","Developed",0,"Central Interior and Appalachian Floodplain Systems",2
+"14710_51_62_Water","14710_51_62","Water",0,"Central Interior and Appalachian Floodplain Systems",0
+"14710_51_62_UN","14710_51_62","UN",0,"Central Interior and Appalachian Floodplain Systems",46
+"14710_51_62_UE","14710_51_62","UE",0,"Central Interior and Appalachian Floodplain Systems",5
+"14712_44_A","14712_44","A",18,"Central Interior and Appalachian Floodplain Systems - Large Floodplains",2
+"14712_44_B","14712_44","B",27,"Central Interior and Appalachian Floodplain Systems - Large Floodplains",26
+"14712_44_C","14712_44","C",55,"Central Interior and Appalachian Floodplain Systems - Large Floodplains",0
+"14712_44_D","14712_44","D",NA,"Central Interior and Appalachian Floodplain Systems - Large Floodplains",0
+"14712_44_E","14712_44","E",NA,"Central Interior and Appalachian Floodplain Systems - Large Floodplains",0
+"14712_44_Agriculture","14712_44","Agriculture",0,"Central Interior and Appalachian Floodplain Systems - Large Floodplains",56
+"14712_44_Developed","14712_44","Developed",0,"Central Interior and Appalachian Floodplain Systems - Large Floodplains",2
+"14712_44_Water","14712_44","Water",0,"Central Interior and Appalachian Floodplain Systems - Large Floodplains",0
+"14712_44_UN","14712_44","UN",0,"Central Interior and Appalachian Floodplain Systems - Large Floodplains",0
+"14712_44_UE","14712_44","UE",0,"Central Interior and Appalachian Floodplain Systems - Large Floodplains",11
+"14720_44_46_47_48_A","14720_44_46_47_48","A",17,"Central Interior and Appalachian Riparian Systems",1
+"14720_44_46_47_48_B","14720_44_46_47_48","B",23,"Central Interior and Appalachian Riparian Systems",26
+"14720_44_46_47_48_C","14720_44_46_47_48","C",13,"Central Interior and Appalachian Riparian Systems",15
+"14720_44_46_47_48_D","14720_44_46_47_48","D",38,"Central Interior and Appalachian Riparian Systems",0
+"14720_44_46_47_48_E","14720_44_46_47_48","E",9,"Central Interior and Appalachian Riparian Systems",0
+"14720_44_46_47_48_Agriculture","14720_44_46_47_48","Agriculture",0,"Central Interior and Appalachian Riparian Systems",33
+"14720_44_46_47_48_Developed","14720_44_46_47_48","Developed",0,"Central Interior and Appalachian Riparian Systems",10
+"14720_44_46_47_48_Water","14720_44_46_47_48","Water",0,"Central Interior and Appalachian Riparian Systems",0
+"14720_44_46_47_48_UN","14720_44_46_47_48","UN",0,"Central Interior and Appalachian Riparian Systems",0
+"14720_44_46_47_48_UE","14720_44_46_47_48","UE",0,"Central Interior and Appalachian Riparian Systems",11
+"14720_49_A","14720_49","A",16,"Central Interior and Appalachian Riparian Systems",6
+"14720_49_B","14720_49","B",22,"Central Interior and Appalachian Riparian Systems",6
+"14720_49_C","14720_49","C",13,"Central Interior and Appalachian Riparian Systems",12
+"14720_49_D","14720_49","D",39,"Central Interior and Appalachian Riparian Systems",0
+"14720_49_E","14720_49","E",10,"Central Interior and Appalachian Riparian Systems",0
+"14720_49_Agriculture","14720_49","Agriculture",0,"Central Interior and Appalachian Riparian Systems",44
+"14720_49_Developed","14720_49","Developed",0,"Central Interior and Appalachian Riparian Systems",12
+"14720_49_Water","14720_49","Water",0,"Central Interior and Appalachian Riparian Systems",0
+"14720_49_UN","14720_49","UN",0,"Central Interior and Appalachian Riparian Systems",0
+"14720_49_UE","14720_49","UE",0,"Central Interior and Appalachian Riparian Systems",17
+"14720_61_62_63_A","14720_61_62_63","A",16,"Central Interior and Appalachian Riparian Systems",0
+"14720_61_62_63_B","14720_61_62_63","B",22,"Central Interior and Appalachian Riparian Systems",13
+"14720_61_62_63_C","14720_61_62_63","C",13,"Central Interior and Appalachian Riparian Systems",11
+"14720_61_62_63_D","14720_61_62_63","D",39,"Central Interior and Appalachian Riparian Systems",0
+"14720_61_62_63_E","14720_61_62_63","E",10,"Central Interior and Appalachian Riparian Systems",0
+"14720_61_62_63_Agriculture","14720_61_62_63","Agriculture",0,"Central Interior and Appalachian Riparian Systems",36
+"14720_61_62_63_Developed","14720_61_62_63","Developed",0,"Central Interior and Appalachian Riparian Systems",19
+"14720_61_62_63_Water","14720_61_62_63","Water",0,"Central Interior and Appalachian Riparian Systems",0
+"14720_61_62_63_UN","14720_61_62_63","UN",0,"Central Interior and Appalachian Riparian Systems",0
+"14720_61_62_63_UE","14720_61_62_63","UE",0,"Central Interior and Appalachian Riparian Systems",16
+"14750_41_50_51_63_64_65_66_A","14750_41_50_51_63_64_65_66","A",16,"Laurentian-Acadian Floodplain Systems",0
+"14750_41_50_51_63_64_65_66_B","14750_41_50_51_63_64_65_66","B",23,"Laurentian-Acadian Floodplain Systems",1
+"14750_41_50_51_63_64_65_66_C","14750_41_50_51_63_64_65_66","C",44,"Laurentian-Acadian Floodplain Systems",16
+"14750_41_50_51_63_64_65_66_D","14750_41_50_51_63_64_65_66","D",17,"Laurentian-Acadian Floodplain Systems",0
+"14750_41_50_51_63_64_65_66_E","14750_41_50_51_63_64_65_66","E",NA,"Laurentian-Acadian Floodplain Systems",0
+"14750_41_50_51_63_64_65_66_Agriculture","14750_41_50_51_63_64_65_66","Agriculture",0,"Laurentian-Acadian Floodplain Systems",10
+"14750_41_50_51_63_64_65_66_Developed","14750_41_50_51_63_64_65_66","Developed",0,"Laurentian-Acadian Floodplain Systems",2
+"14750_41_50_51_63_64_65_66_Water","14750_41_50_51_63_64_65_66","Water",0,"Laurentian-Acadian Floodplain Systems",0
+"14750_41_50_51_63_64_65_66_UN","14750_41_50_51_63_64_65_66","UN",0,"Laurentian-Acadian Floodplain Systems",57
+"14750_41_50_51_63_64_65_66_UE","14750_41_50_51_63_64_65_66","UE",0,"Laurentian-Acadian Floodplain Systems",10
+"14770_40_41_50_51_A","14770_40_41_50_51","A",14,"Boreal Acidic Peatland Systems",6
+"14770_40_41_50_51_B","14770_40_41_50_51","B",16,"Boreal Acidic Peatland Systems",29
+"14770_40_41_50_51_C","14770_40_41_50_51","C",38,"Boreal Acidic Peatland Systems",20
+"14770_40_41_50_51_D","14770_40_41_50_51","D",23,"Boreal Acidic Peatland Systems",23
+"14770_40_41_50_51_E","14770_40_41_50_51","E",9,"Boreal Acidic Peatland Systems",0
+"14770_40_41_50_51_Agriculture","14770_40_41_50_51","Agriculture",0,"Boreal Acidic Peatland Systems",8
+"14770_40_41_50_51_Developed","14770_40_41_50_51","Developed",0,"Boreal Acidic Peatland Systems",1
+"14770_40_41_50_51_Water","14770_40_41_50_51","Water",0,"Boreal Acidic Peatland Systems",0
+"14770_40_41_50_51_UN","14770_40_41_50_51","UN",0,"Boreal Acidic Peatland Systems",6
+"14770_40_41_50_51_UE","14770_40_41_50_51","UE",0,"Boreal Acidic Peatland Systems",4
+"14790_41_42_47_48_50_51_53_A","14790_41_42_47_48_50_51_53","A",24,"Central Interior and Appalachian Swamp Systems",3
+"14790_41_42_47_48_50_51_53_B","14790_41_42_47_48_50_51_53","B",36,"Central Interior and Appalachian Swamp Systems",3
+"14790_41_42_47_48_50_51_53_C","14790_41_42_47_48_50_51_53","C",40,"Central Interior and Appalachian Swamp Systems",57
+"14790_41_42_47_48_50_51_53_D","14790_41_42_47_48_50_51_53","D",NA,"Central Interior and Appalachian Swamp Systems",0
+"14790_41_42_47_48_50_51_53_E","14790_41_42_47_48_50_51_53","E",NA,"Central Interior and Appalachian Swamp Systems",0
+"14790_41_42_47_48_50_51_53_Agriculture","14790_41_42_47_48_50_51_53","Agriculture",0,"Central Interior and Appalachian Swamp Systems",9
+"14790_41_42_47_48_50_51_53_Developed","14790_41_42_47_48_50_51_53","Developed",0,"Central Interior and Appalachian Swamp Systems",3
+"14790_41_42_47_48_50_51_53_Water","14790_41_42_47_48_50_51_53","Water",0,"Central Interior and Appalachian Swamp Systems",0
+"14790_41_42_47_48_50_51_53_UN","14790_41_42_47_48_50_51_53","UN",0,"Central Interior and Appalachian Swamp Systems",13
+"14790_41_42_47_48_50_51_53_UE","14790_41_42_47_48_50_51_53","UE",0,"Central Interior and Appalachian Swamp Systems",9
+"14790_52_62_A","14790_52_62","A",15,"Central Interior and Appalachian Swamp Systems",0
+"14790_52_62_B","14790_52_62","B",21,"Central Interior and Appalachian Swamp Systems",0
+"14790_52_62_C","14790_52_62","C",64,"Central Interior and Appalachian Swamp Systems",17
+"14790_52_62_D","14790_52_62","D",NA,"Central Interior and Appalachian Swamp Systems",0
+"14790_52_62_E","14790_52_62","E",NA,"Central Interior and Appalachian Swamp Systems",0
+"14790_52_62_Agriculture","14790_52_62","Agriculture",0,"Central Interior and Appalachian Swamp Systems",62
+"14790_52_62_Developed","14790_52_62","Developed",0,"Central Interior and Appalachian Swamp Systems",6
+"14790_52_62_Water","14790_52_62","Water",0,"Central Interior and Appalachian Swamp Systems",0
+"14790_52_62_UN","14790_52_62","UN",0,"Central Interior and Appalachian Swamp Systems",1
+"14790_52_62_UE","14790_52_62","UE",0,"Central Interior and Appalachian Swamp Systems",10
+"14810_41_50_51_63_A","14810_41_50_51_63","A",14,"Laurentian-Acadian Alkaline Conifer-Hardwood Swamp",19
+"14810_41_50_51_63_B","14810_41_50_51_63","B",11,"Laurentian-Acadian Alkaline Conifer-Hardwood Swamp",2
+"14810_41_50_51_63_C","14810_41_50_51_63","C",21,"Laurentian-Acadian Alkaline Conifer-Hardwood Swamp",10
+"14810_41_50_51_63_D","14810_41_50_51_63","D",54,"Laurentian-Acadian Alkaline Conifer-Hardwood Swamp",52
+"14810_41_50_51_63_E","14810_41_50_51_63","E",NA,"Laurentian-Acadian Alkaline Conifer-Hardwood Swamp",0
+"14810_41_50_51_63_Agriculture","14810_41_50_51_63","Agriculture",0,"Laurentian-Acadian Alkaline Conifer-Hardwood Swamp",6
+"14810_41_50_51_63_Developed","14810_41_50_51_63","Developed",0,"Laurentian-Acadian Alkaline Conifer-Hardwood Swamp",2
+"14810_41_50_51_63_Water","14810_41_50_51_63","Water",0,"Laurentian-Acadian Alkaline Conifer-Hardwood Swamp",0
+"14810_41_50_51_63_UN","14810_41_50_51_63","UN",0,"Laurentian-Acadian Alkaline Conifer-Hardwood Swamp",0
+"14810_41_50_51_63_UE","14810_41_50_51_63","UE",0,"Laurentian-Acadian Alkaline Conifer-Hardwood Swamp",6
+"14820_39_40_A","14820_39_40","A",40,"Great Plains Prairie Pothole",0
+"14820_39_40_B","14820_39_40","B",60,"Great Plains Prairie Pothole",33
+"14820_39_40_C","14820_39_40","C",NA,"Great Plains Prairie Pothole",0
+"14820_39_40_D","14820_39_40","D",NA,"Great Plains Prairie Pothole",0
+"14820_39_40_E","14820_39_40","E",NA,"Great Plains Prairie Pothole",0
+"14820_39_40_Agriculture","14820_39_40","Agriculture",0,"Great Plains Prairie Pothole",33
+"14820_39_40_Developed","14820_39_40","Developed",0,"Great Plains Prairie Pothole",1
+"14820_39_40_Water","14820_39_40","Water",0,"Great Plains Prairie Pothole",0
+"14820_39_40_UN","14820_39_40","UN",0,"Great Plains Prairie Pothole",2
+"14820_39_40_UE","14820_39_40","UE",0,"Great Plains Prairie Pothole",28
+"14880_38_42_43_A","14880_38_42_43","A",100,"Eastern Great Plains Wet Meadow-Prairie-Marsh",4
+"14880_38_42_43_B","14880_38_42_43","B",NA,"Eastern Great Plains Wet Meadow-Prairie-Marsh",0
+"14880_38_42_43_C","14880_38_42_43","C",NA,"Eastern Great Plains Wet Meadow-Prairie-Marsh",0
+"14880_38_42_43_D","14880_38_42_43","D",NA,"Eastern Great Plains Wet Meadow-Prairie-Marsh",0
+"14880_38_42_43_E","14880_38_42_43","E",NA,"Eastern Great Plains Wet Meadow-Prairie-Marsh",0
+"14880_38_42_43_Agriculture","14880_38_42_43","Agriculture",0,"Eastern Great Plains Wet Meadow-Prairie-Marsh",79
+"14880_38_42_43_Developed","14880_38_42_43","Developed",0,"Eastern Great Plains Wet Meadow-Prairie-Marsh",5
+"14880_38_42_43_Water","14880_38_42_43","Water",0,"Eastern Great Plains Wet Meadow-Prairie-Marsh",0
+"14880_38_42_43_UN","14880_38_42_43","UN",0,"Eastern Great Plains Wet Meadow-Prairie-Marsh",1
+"14880_38_42_43_UE","14880_38_42_43","UE",0,"Eastern Great Plains Wet Meadow-Prairie-Marsh",9
+"14920_41_50_51_52_63_A","14920_41_50_51_52_63","A",22,"Great Lakes Coastal Marsh Systems",0
+"14920_41_50_51_52_63_B","14920_41_50_51_52_63","B",22,"Great Lakes Coastal Marsh Systems",6
+"14920_41_50_51_52_63_C","14920_41_50_51_52_63","C",56,"Great Lakes Coastal Marsh Systems",0
+"14920_41_50_51_52_63_D","14920_41_50_51_52_63","D",NA,"Great Lakes Coastal Marsh Systems",0
+"14920_41_50_51_52_63_E","14920_41_50_51_52_63","E",NA,"Great Lakes Coastal Marsh Systems",0
+"14920_41_50_51_52_63_Agriculture","14920_41_50_51_52_63","Agriculture",0,"Great Lakes Coastal Marsh Systems",4
+"14920_41_50_51_52_63_Developed","14920_41_50_51_52_63","Developed",0,"Great Lakes Coastal Marsh Systems",15
+"14920_41_50_51_52_63_Water","14920_41_50_51_52_63","Water",0,"Great Lakes Coastal Marsh Systems",0
+"14920_41_50_51_52_63_UN","14920_41_50_51_52_63","UN",0,"Great Lakes Coastal Marsh Systems",22
+"14920_41_50_51_52_63_UE","14920_41_50_51_52_63","UE",0,"Great Lakes Coastal Marsh Systems",21
+"14930_41_42_44_50_A","14930_41_42_44_50","A",8,"Central Interior and Appalachian Shrub-Herbaceous Wetland Systems",0
+"14930_41_42_44_50_B","14930_41_42_44_50","B",60,"Central Interior and Appalachian Shrub-Herbaceous Wetland Systems",0
+"14930_41_42_44_50_C","14930_41_42_44_50","C",28,"Central Interior and Appalachian Shrub-Herbaceous Wetland Systems",0
+"14930_41_42_44_50_D","14930_41_42_44_50","D",4,"Central Interior and Appalachian Shrub-Herbaceous Wetland Systems",14
+"14930_41_42_44_50_E","14930_41_42_44_50","E",NA,"Central Interior and Appalachian Shrub-Herbaceous Wetland Systems",0
+"14930_41_42_44_50_Agriculture","14930_41_42_44_50","Agriculture",0,"Central Interior and Appalachian Shrub-Herbaceous Wetland Systems",19
+"14930_41_42_44_50_Developed","14930_41_42_44_50","Developed",0,"Central Interior and Appalachian Shrub-Herbaceous Wetland Systems",3
+"14930_41_42_44_50_Water","14930_41_42_44_50","Water",0,"Central Interior and Appalachian Shrub-Herbaceous Wetland Systems",0
+"14930_41_42_44_50_UN","14930_41_42_44_50","UN",0,"Central Interior and Appalachian Shrub-Herbaceous Wetland Systems",47
+"14930_41_42_44_50_UE","14930_41_42_44_50","UE",0,"Central Interior and Appalachian Shrub-Herbaceous Wetland Systems",14
+"14930_52_62_A","14930_52_62","A",8,"Central Interior and Appalachian Shrub-Herbaceous Wetland Systems",0
+"14930_52_62_B","14930_52_62","B",59,"Central Interior and Appalachian Shrub-Herbaceous Wetland Systems",0
+"14930_52_62_C","14930_52_62","C",30,"Central Interior and Appalachian Shrub-Herbaceous Wetland Systems",0
+"14930_52_62_D","14930_52_62","D",3,"Central Interior and Appalachian Shrub-Herbaceous Wetland Systems",50
+"14930_52_62_E","14930_52_62","E",NA,"Central Interior and Appalachian Shrub-Herbaceous Wetland Systems",0
+"14930_52_62_Agriculture","14930_52_62","Agriculture",0,"Central Interior and Appalachian Shrub-Herbaceous Wetland Systems",20
+"14930_52_62_Developed","14930_52_62","Developed",0,"Central Interior and Appalachian Shrub-Herbaceous Wetland Systems",6
+"14930_52_62_Water","14930_52_62","Water",0,"Central Interior and Appalachian Shrub-Herbaceous Wetland Systems",0
+"14930_52_62_UN","14930_52_62","UN",0,"Central Interior and Appalachian Shrub-Herbaceous Wetland Systems",8
+"14930_52_62_UE","14930_52_62","UE",0,"Central Interior and Appalachian Shrub-Herbaceous Wetland Systems",14
+"14940_41_50_51_A","14940_41_50_51","A",8,"Laurentian-Acadian Shrub-Herbaceous Wetland Systems",0
+"14940_41_50_51_B","14940_41_50_51","B",56,"Laurentian-Acadian Shrub-Herbaceous Wetland Systems",16
+"14940_41_50_51_C","14940_41_50_51","C",31,"Laurentian-Acadian Shrub-Herbaceous Wetland Systems",0
+"14940_41_50_51_D","14940_41_50_51","D",5,"Laurentian-Acadian Shrub-Herbaceous Wetland Systems",12
+"14940_41_50_51_E","14940_41_50_51","E",NA,"Laurentian-Acadian Shrub-Herbaceous Wetland Systems",0
+"14940_41_50_51_Agriculture","14940_41_50_51","Agriculture",0,"Laurentian-Acadian Shrub-Herbaceous Wetland Systems",7
+"14940_41_50_51_Developed","14940_41_50_51","Developed",0,"Laurentian-Acadian Shrub-Herbaceous Wetland Systems",1
+"14940_41_50_51_Water","14940_41_50_51","Water",0,"Laurentian-Acadian Shrub-Herbaceous Wetland Systems",0
+"14940_41_50_51_UN","14940_41_50_51","UN",0,"Laurentian-Acadian Shrub-Herbaceous Wetland Systems",55
+"14940_41_50_51_UE","14940_41_50_51","UE",0,"Laurentian-Acadian Shrub-Herbaceous Wetland Systems",5
+"14950_31_39_40_A","14950_31_39_40","A",47,"Western Great Plains Depressional Wetland Systems",4
+"14950_31_39_40_B","14950_31_39_40","B",53,"Western Great Plains Depressional Wetland Systems",0
+"14950_31_39_40_C","14950_31_39_40","C",NA,"Western Great Plains Depressional Wetland Systems",0
+"14950_31_39_40_D","14950_31_39_40","D",NA,"Western Great Plains Depressional Wetland Systems",0
+"14950_31_39_40_E","14950_31_39_40","E",NA,"Western Great Plains Depressional Wetland Systems",0
+"14950_31_39_40_Agriculture","14950_31_39_40","Agriculture",0,"Western Great Plains Depressional Wetland Systems",38
+"14950_31_39_40_Developed","14950_31_39_40","Developed",0,"Western Great Plains Depressional Wetland Systems",1
+"14950_31_39_40_Water","14950_31_39_40","Water",0,"Western Great Plains Depressional Wetland Systems",0
+"14950_31_39_40_UN","14950_31_39_40","UN",0,"Western Great Plains Depressional Wetland Systems",46
+"14950_31_39_40_UE","14950_31_39_40","UE",0,"Western Great Plains Depressional Wetland Systems",8
+"14950_38_A","14950_38","A",47,"Western Great Plains Depressional Wetland Systems",0
+"14950_38_B","14950_38","B",53,"Western Great Plains Depressional Wetland Systems",0
+"14950_38_C","14950_38","C",NA,"Western Great Plains Depressional Wetland Systems",0
+"14950_38_D","14950_38","D",NA,"Western Great Plains Depressional Wetland Systems",0
+"14950_38_E","14950_38","E",NA,"Western Great Plains Depressional Wetland Systems",0
+"14950_38_Agriculture","14950_38","Agriculture",0,"Western Great Plains Depressional Wetland Systems",81
+"14950_38_Developed","14950_38","Developed",0,"Western Great Plains Depressional Wetland Systems",4
+"14950_38_Water","14950_38","Water",0,"Western Great Plains Depressional Wetland Systems",0
+"14950_38_UN","14950_38","UN",0,"Western Great Plains Depressional Wetland Systems",7
+"14950_38_UE","14950_38","UE",0,"Western Great Plains Depressional Wetland Systems",5
+"15170_42_49_50_A","15170_42_49_50","A",32,"Paleozoic Plateau Bluff and Talus",0
+"15170_42_49_50_B","15170_42_49_50","B",9,"Paleozoic Plateau Bluff and Talus",0
+"15170_42_49_50_C","15170_42_49_50","C",39,"Paleozoic Plateau Bluff and Talus",37
+"15170_42_49_50_D","15170_42_49_50","D",9,"Paleozoic Plateau Bluff and Talus",4
+"15170_42_49_50_E","15170_42_49_50","E",11,"Paleozoic Plateau Bluff and Talus",5
+"15170_42_49_50_Agriculture","15170_42_49_50","Agriculture",0,"Paleozoic Plateau Bluff and Talus",38
+"15170_42_49_50_Developed","15170_42_49_50","Developed",0,"Paleozoic Plateau Bluff and Talus",4
+"15170_42_49_50_Water","15170_42_49_50","Water",0,"Paleozoic Plateau Bluff and Talus",0
+"15170_42_49_50_UN","15170_42_49_50","UN",0,"Paleozoic Plateau Bluff and Talus",0
+"15170_42_49_50_UE","15170_42_49_50","UE",0,"Paleozoic Plateau Bluff and Talus",9
+"15180_43_47_49_52_62_63_64_65_A","15180_43_47_49_52_62_63_64_65","A",11,"North-Central Interior Wet Flatwoods",0
+"15180_43_47_49_52_62_63_64_65_B","15180_43_47_49_52_62_63_64_65","B",16,"North-Central Interior Wet Flatwoods",23
+"15180_43_47_49_52_62_63_64_65_C","15180_43_47_49_52_62_63_64_65","C",73,"North-Central Interior Wet Flatwoods",0
+"15180_43_47_49_52_62_63_64_65_D","15180_43_47_49_52_62_63_64_65","D",NA,"North-Central Interior Wet Flatwoods",0
+"15180_43_47_49_52_62_63_64_65_E","15180_43_47_49_52_62_63_64_65","E",NA,"North-Central Interior Wet Flatwoods",0
+"15180_43_47_49_52_62_63_64_65_Agriculture","15180_43_47_49_52_62_63_64_65","Agriculture",0,"North-Central Interior Wet Flatwoods",43
+"15180_43_47_49_52_62_63_64_65_Developed","15180_43_47_49_52_62_63_64_65","Developed",0,"North-Central Interior Wet Flatwoods",14
+"15180_43_47_49_52_62_63_64_65_Water","15180_43_47_49_52_62_63_64_65","Water",0,"North-Central Interior Wet Flatwoods",0
+"15180_43_47_49_52_62_63_64_65_UN","15180_43_47_49_52_62_63_64_65","UN",0,"North-Central Interior Wet Flatwoods",2
+"15180_43_47_49_52_62_63_64_65_UE","15180_43_47_49_52_62_63_64_65","UE",0,"North-Central Interior Wet Flatwoods",15

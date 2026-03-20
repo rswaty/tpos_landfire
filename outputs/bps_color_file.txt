@@ -1,0 +1,95 @@
+2127,0,191,176,255,Central Interior and Appalachian Floodplain Systems
+2049,0,191,176,255,Central Interior and Appalachian Floodplain Systems
+1973,0,191,176,255,Central Interior and Appalachian Floodplain Systems
+1635,0,191,176,255,Central Interior and Appalachian Floodplain Systems
+1579,0,191,176,255,Central Interior and Appalachian Floodplain Systems
+2084,0,191,176,255,Central Interior and Appalachian Floodplain Systems
+1606,0,191,176,255,Central Interior and Appalachian Floodplain Systems
+2033,0,191,176,255,Central Interior and Appalachian Floodplain Systems
+2152,0,191,176,255,Central Interior and Appalachian Floodplain Systems
+1915,0,191,176,255,Central Interior and Appalachian Floodplain Systems
+2054,112,168,112,255,Central Mixedgrass Prairie
+1681,112,168,112,255,Central Mixedgrass Prairie
+2029,232,255,196,255,Central Tallgrass Prairie
+2046,232,255,196,255,Central Tallgrass Prairie
+2125,232,255,196,255,Central Tallgrass Prairie
+2062,232,255,196,255,Central Tallgrass Prairie
+1576,232,255,196,255,Central Tallgrass Prairie
+2148,232,255,196,255,Central Tallgrass Prairie
+1972,232,255,196,255,Central Tallgrass Prairie
+1632,232,255,196,255,Central Tallgrass Prairie
+1689,232,255,196,255,Central Tallgrass Prairie
+2126,75,170,190,255,Eastern Great Plains Floodplain Systems
+1671,75,170,190,255,Eastern Great Plains Floodplain Systems
+2064,75,170,190,255,Eastern Great Plains Floodplain Systems
+2048,75,170,190,255,Eastern Great Plains Floodplain Systems
+1655,75,170,190,255,Eastern Great Plains Floodplain Systems
+1690,75,170,190,255,Eastern Great Plains Floodplain Systems
+2032,75,170,190,255,Eastern Great Plains Floodplain Systems
+1967,0,156,44,255,North-Central Interior Beech-Maple Forest
+1619,0,156,44,255,North-Central Interior Beech-Maple Forest
+2071,0,156,44,255,North-Central Interior Beech-Maple Forest
+1565,0,156,44,255,North-Central Interior Beech-Maple Forest
+1911,0,156,44,255,North-Central Interior Beech-Maple Forest
+2019,0,156,44,255,North-Central Interior Beech-Maple Forest
+1966,179,207,143,255,North-Central Interior Dry Oak Forest and Woodland
+1618,179,207,143,255,North-Central Interior Dry Oak Forest and Woodland
+2135,179,207,143,255,North-Central Interior Dry Oak Forest and Woodland
+2018,179,207,143,255,North-Central Interior Dry Oak Forest and Woodland
+1564,179,207,143,255,North-Central Interior Dry Oak Forest and Woodland
+2118,179,207,143,255,North-Central Interior Dry Oak Forest and Woodland
+1664,179,207,143,255,North-Central Interior Dry Oak Forest and Woodland
+2040,179,207,143,255,North-Central Interior Dry Oak Forest and Woodland
+2117,176,163,222,255,North-Central Interior Dry-Mesic Oak Forest and Woodland
+2017,176,163,222,255,North-Central Interior Dry-Mesic Oak Forest and Woodland
+1965,176,163,222,255,North-Central Interior Dry-Mesic Oak Forest and Woodland
+2039,176,163,222,255,North-Central Interior Dry-Mesic Oak Forest and Woodland
+1617,176,163,222,255,North-Central Interior Dry-Mesic Oak Forest and Woodland
+1590,176,163,222,255,North-Central Interior Dry-Mesic Oak Forest and Woodland
+1563,176,163,222,255,North-Central Interior Dry-Mesic Oak Forest and Woodland
+2060,176,163,222,255,North-Central Interior Dry-Mesic Oak Forest and Woodland
+1910,176,163,222,255,North-Central Interior Dry-Mesic Oak Forest and Woodland
+2134,176,163,222,255,North-Central Interior Dry-Mesic Oak Forest and Woodland
+2070,176,163,222,255,North-Central Interior Dry-Mesic Oak Forest and Woodland
+1663,176,163,222,255,North-Central Interior Dry-Mesic Oak Forest and Woodland
+2041,237,161,102,255,North-Central Interior Maple-Basswood Forest
+1591,237,161,102,255,North-Central Interior Maple-Basswood Forest
+1566,237,161,102,255,North-Central Interior Maple-Basswood Forest
+2119,237,161,102,255,North-Central Interior Maple-Basswood Forest
+2020,237,161,102,255,North-Central Interior Maple-Basswood Forest
+1648,237,161,102,255,North-Central Interior Maple-Basswood Forest
+1665,237,161,102,255,North-Central Interior Maple-Basswood Forest
+2137,237,161,102,255,North-Central Interior Maple-Basswood Forest
+2061,237,161,102,255,North-Central Interior Maple-Basswood Forest
+1570,230,213,138,255,North-Central Interior Oak Savanna
+1599,230,213,138,255,North-Central Interior Oak Savanna
+1968,230,213,138,255,North-Central Interior Oak Savanna
+1652,230,213,138,255,North-Central Interior Oak Savanna
+2144,230,213,138,255,North-Central Interior Oak Savanna
+1626,230,213,138,255,North-Central Interior Oak Savanna
+2121,230,213,138,255,North-Central Interior Oak Savanna
+1668,230,213,138,255,North-Central Interior Oak Savanna
+2024,230,213,138,255,North-Central Interior Oak Savanna
+1669,214,0,157,255,North-Central Interior Sand and Gravel Tallgrass Prairie
+1603,214,0,157,255,North-Central Interior Sand and Gravel Tallgrass Prairie
+1653,214,0,157,255,North-Central Interior Sand and Gravel Tallgrass Prairie
+1575,214,0,157,255,North-Central Interior Sand and Gravel Tallgrass Prairie
+2123,214,0,157,255,North-Central Interior Sand and Gravel Tallgrass Prairie
+1631,214,0,157,255,North-Central Interior Sand and Gravel Tallgrass Prairie
+1971,214,0,157,255,North-Central Interior Sand and Gravel Tallgrass Prairie
+2045,214,0,157,255,North-Central Interior Sand and Gravel Tallgrass Prairie
+2028,214,0,157,255,North-Central Interior Sand and Gravel Tallgrass Prairie
+1627,255,235,176,255,North-Central Oak Barrens
+1571,255,235,176,255,North-Central Oak Barrens
+1600,255,235,176,255,North-Central Oak Barrens
+1969,255,235,176,255,North-Central Oak Barrens
+2043,255,235,176,255,North-Central Oak Barrens
+2122,255,235,176,255,North-Central Oak Barrens
+2025,255,235,176,255,North-Central Oak Barrens
+1670,184,132,29,255,Northern Tallgrass Prairie
+1654,184,132,29,255,Northern Tallgrass Prairie
+2124,184,132,29,255,Northern Tallgrass Prairie
+1604,184,132,29,255,Northern Tallgrass Prairie
+1660,215,255,232,255,Northwestern Great Plains Mixedgrass Prairie
+1643,215,255,232,255,Northwestern Great Plains Mixedgrass Prairie
+1682,215,255,232,255,Northwestern Great Plains Mixedgrass Prairie
